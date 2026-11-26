@@ -1,0 +1,70 @@
+{
+  "status": "LOCAL_FACTORY_QUALIFIED_SERVER_GPU_NOT_RUN_NOT_AUTHORIZED_FULL8",
+  "group_id": "fgs_mapped025_tgvraw_shared",
+  "members": [
+    "fgs_mapped025_then_tgv_raw",
+    "matched_fgs_author_mapped025"
+  ],
+  "factory": "groups/fgs_tgv_group_20261024.py::build(global_parameters,device)->refine(rgb,S,enabled)",
+  "shared_calculation": "One unchanged pure chain.refine call constructs mappedFGS once, filters each nonzero channel once, constructs .75S+.25FGS(S), then runs one joint full-nonzero-C TGV500 solve. The chain and matchedFGS outputs share that same first stage; two independent solves are forbidden.",
+  "disabled": "Both member outputs equal the original S exactly; no FGS/TGV call or CUDA initialization is required for the disabled call.",
+  "input": "Aligned original uint8 RGB and source-verified finite, unnormalized CHW FP32 AWM responses in[0,1]. Neural generation remains the existing frozen FP16 protocol. No labels, class IDs, GT, confusion matrices or historical predictions enter the factory.",
+  "frozen_parameters": {
+    "FGS_author_lambda": 900.0,
+    "FGS_OpenCV_lambda": 342.85714285714283,
+    "FGS_sigma_color_uint8": 25.5,
+    "FGS_iterations": 3,
+    "FGS_lambda_attenuation": 0.25,
+    "FGS_residual_strength": 0.25,
+    "TGV_alpha1": 0.1,
+    "TGV_alpha0": 0.2,
+    "TGV_iterations": 500,
+    "whole_group_cost_guard_seconds": 60.0
+  },
+  "response_protocol": "FGS output is range-checked with original1e-4 tolerance then explicitly clipped; .25 residual is applied before TGV. TGV internal equations are unclipped, with final explicit clip[0,1]. No softmax, probability normalization, class pruning or background modification. Caller performs the frozen three-task BG0.4 and five-task Raw Argmax decision after continuous refinement.",
+  "TGV_math": "Exact copied CUDA string with SHA2564bdbb4525cb4b89b45c3f95459b1480ce1aa4be0c8f4b35abf38545c11a66832, full-C joint projections, exact-zero compaction preserving nonzero class order, block128, FP32,500 steps and --fmad=false. No per-class independent TGV solve and no convergence certification.",
+  "source_handling": {
+    "original_development_sources_modified": false,
+    "copy_identity": "algorithms/fgs_tgv_20261024/SOURCE_COPIES.json",
+    "FGS_evaluation_file": "Included only as original hash-pinned AST source. Unchanged chain extracts/compiles only build and filtered_channel; the evaluation module is never imported and GT/framework code is not executed.",
+    "operators_shim": "Only exposes existing OpenCV contrib4.13.0 with threads4 and OpenCL disabled, preserving original operators deployment settings.",
+    "OpenCV_Linux": "Reuse source_package/linux_deps configured in round2 server_paths.json; fail if absent, wrong version or loaded from another root. No environment or binary dependency copied.",
+    "module_isolation": "Unchanged bare imports are temporarily bound to this group's copied module objects under a lock, then previous sys.modules entries are restored. Original process/module sources remain unchanged.",
+    "factory_autocast_boundary": "New factory explicitly disables CUDA autocast, queries/records the actual state and restores caller context. Frozen pure chain/math and all parameters remain unchanged."
+  },
+  "platform": {
+    "Windows": "Never replace copied fused._kernels; new platform loader delegates on Windows, so hooking it there would recurse. Actual local Windows factory execution passed.",
+    "Linux": "Only the isolated copied fused._kernels is hooked to the source-pinned platform loader. Compile the identical source for actual queried device capability using installed NVRTC12.8, --std=c++11 and --fmad=false, and current Torch context/stream. Never reuse localcompute120 PTX on Turing.",
+    "actual_Linux_NVRTC_compile": "NOT_RUN",
+    "actual_Linux_driver_load": "NOT_RUN",
+    "actual_Linux_GPU_numerical": "NOT_RUN",
+    "actual_Linux_GPU_runtime_and_VRAM": "NOT_RUN"
+  },
+  "local_qualification": {
+    "proof": "FGS_TGV_GROUP_LOCAL_GPU_FINAL_QUALIFICATION_20261024.json",
+    "actual_replayed_indices": [
+      47,
+      633
+    ],
+    "each_image_actual_FGS_calls": 1,
+    "each_image_actual_TGV_solves": 1,
+    "both_members_sealed800_prediction_SHA_exact": true,
+    "disabled_all_members_exact": true,
+    "input_content_and_writeability_preserved": true,
+    "all800_metadata_identity_checked": true,
+    "full800_factory_replayed": false,
+    "GT_or_CM_read": false,
+    "SAM3_forwards": 0,
+    "local_GPU_seconds": {
+      "index47": 0.36238740000408143,
+      "index633": 6.560315200011246
+    },
+    "local_peak_allocated_bytes": {
+      "index47": 66620928,
+      "index633": 3514834432
+    },
+    "runtime": "Actual RTX5060Ti compute120; NVRTC12.8; CUDA driver API version13000; Torch2.8.0+cu128; FP32 postprocessing, --fmad=false. These are local costs, not server cost estimates.",
+    "actual_nested_autocast_disabled_and_caller_restored": true
+  },
+  "research_boundary": "The consumed FP16 DEV800 evidence is development evidence only. Retention does not establish stability, independent generalization, Full8 success or +0.5. No new formal experiment has been started. Registry/controller integration and server authorization remain separate."
+}

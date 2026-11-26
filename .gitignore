@@ -1,0 +1,19 @@
+# Local configuration, datasets, checkpoints and predictions
+/configs/paths.local.json
+/runs/
+/data/
+/weights/
+/checkpoints/
+/assets/
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+*.tar
+*.tar.gz
+.env
+.env.local

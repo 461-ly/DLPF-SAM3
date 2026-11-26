@@ -1,0 +1,24 @@
+{
+  "python": "/absolute/path/to/venv/bin/python",
+  "checkpoint": "/absolute/path/to/weights/sam3.pt",
+  "nltk_data": "/absolute/path/to/nltk_data",
+  "data": {
+    "voc21": "/absolute/path/to/VOC2012",
+    "voc20": "/absolute/path/to/VOC2012",
+    "context60": "/absolute/path/to/VOC2010",
+    "context59": "/absolute/path/to/VOC2010",
+    "coco_object": "/absolute/path/to/COCOObject",
+    "coco_stuff164k": "/absolute/path/to/COCOStuff",
+    "city_scapes": "/absolute/path/to/Cityscapes",
+    "ade20k": "/absolute/path/to/ADEChallengeData2016"
+  },
+  "gpus": ["0", "1"],
+  "min_free_mib": 20000,
+  "allow_frozen_mmcv_import_shim": true,
+  "require_native_mmcv_ops": false,
+  "preflight_idle_seconds": 600,
+  "prepare_idle_seconds": 1800,
+  "worker_idle_seconds": 1200,
+  "expected_python_major_minor": "3.12",
+  "expected_module_versions": {"torch": "2.8.0+cu128"}
+}

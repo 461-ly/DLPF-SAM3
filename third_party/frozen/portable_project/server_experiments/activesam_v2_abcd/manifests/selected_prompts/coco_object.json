@@ -1,0 +1,950 @@
+{
+  "protocol": "stage10_frozen_text_only_hard_sdg_top2",
+  "dataset": "coco_object",
+  "max_concepts_per_class": 5,
+  "max_auxiliaries": 2,
+  "use_sdg": true,
+  "delta": 0.0,
+  "concept_candidate_sha256": "0eb3e1bacbf11ea486e50486934b5c6a5bb17d771de2c07f2f765fa0435ea248",
+  "frozen_text_cache_sha256": "2dde7b2d20c039fe2c4c6b7f962dc6ad6a2dbc069727c036e59caa5a15d6512c",
+  "classes": [
+    {
+      "class_id": 0,
+      "class_name": "background",
+      "selected_prompts": [
+        "sky",
+        "atmosphere"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "person",
+      "selected_prompts": [
+        "person in shirt",
+        "person in jeans"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "bicycle",
+      "selected_prompts": [
+        "pedal bicycle",
+        "pedal bike"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "car",
+      "selected_prompts": [
+        "motor car",
+        "passenger car"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 4,
+      "class_name": "motorcycle",
+      "selected_prompts": [
+        "street motorcycle",
+        "sport motorcycle"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "airplane",
+      "selected_prompts": [
+        "aircraft",
+        "passenger plane"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 6,
+      "class_name": "bus",
+      "selected_prompts": [
+        "city bus",
+        "transit bus"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "train",
+      "selected_prompts": [
+        "rail train",
+        "freight train"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 8,
+      "class_name": "truck",
+      "selected_prompts": [
+        "delivery truck",
+        "pickup truck"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 9,
+      "class_name": "boat",
+      "selected_prompts": [
+        "small boat",
+        "fishing boat"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 10,
+      "class_name": "traffic light",
+      "selected_prompts": [
+        "traffic lights",
+        "traffic signal"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 11,
+      "class_name": "fire hydrant",
+      "selected_prompts": [
+        "hydrant",
+        "water hydrant"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 12,
+      "class_name": "stop sign",
+      "selected_prompts": [
+        "road stop sign"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 13,
+      "class_name": "parking meter",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 14,
+      "class_name": "bench",
+      "selected_prompts": [
+        "park bench",
+        "bench seat"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 15,
+      "class_name": "bird",
+      "selected_prompts": [
+        "avian"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 16,
+      "class_name": "cat",
+      "selected_prompts": [
+        "house cat",
+        "pet cat"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 17,
+      "class_name": "dog",
+      "selected_prompts": [
+        "pet dog",
+        "dog animal"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 18,
+      "class_name": "horse",
+      "selected_prompts": [
+        "horse animal",
+        "riding horse"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 19,
+      "class_name": "sheep",
+      "selected_prompts": [
+        "sheep animal",
+        "wool sheep"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 20,
+      "class_name": "cow",
+      "selected_prompts": [
+        "cow animal",
+        "dairy cow"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 21,
+      "class_name": "elephant",
+      "selected_prompts": [
+        "elephant animal",
+        "asian elephant"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 22,
+      "class_name": "bear",
+      "selected_prompts": [
+        "black bear",
+        "brown bear"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 23,
+      "class_name": "zebra",
+      "selected_prompts": [
+        "zebra herd",
+        "zebra animal"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 24,
+      "class_name": "giraffe",
+      "selected_prompts": [
+        "tall giraffe",
+        "giraffe animal"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 25,
+      "class_name": "backpack",
+      "selected_prompts": [
+        "school backpack",
+        "back pack"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 26,
+      "class_name": "umbrella",
+      "selected_prompts": [
+        "sun umbrella",
+        "rain umbrella"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 27,
+      "class_name": "handbag",
+      "selected_prompts": [
+        "lady handbag",
+        "purse"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 28,
+      "class_name": "tie",
+      "selected_prompts": [
+        "neck tie",
+        "bow tie"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 29,
+      "class_name": "suitcase",
+      "selected_prompts": [
+        "travel suitcase",
+        "carry on suitcase"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 30,
+      "class_name": "frisbee",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 31,
+      "class_name": "skis",
+      "selected_prompts": [
+        "snow skis",
+        "pair of skis"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 32,
+      "class_name": "snowboard",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 33,
+      "class_name": "sports ball",
+      "selected_prompts": [
+        "ball",
+        "sport ball"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 34,
+      "class_name": "kite",
+      "selected_prompts": [
+        "wind kite",
+        "flying kite"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 35,
+      "class_name": "baseball bat",
+      "selected_prompts": [
+        "bat",
+        "wood bat"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 36,
+      "class_name": "baseball glove",
+      "selected_prompts": [
+        "baseball mitt",
+        "catcher glove"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 37,
+      "class_name": "skateboard",
+      "selected_prompts": [
+        "street skateboard"
+      ],
+      "selected_concept_ids": [
+        3
+      ]
+    },
+    {
+      "class_id": 38,
+      "class_name": "surfboard",
+      "selected_prompts": [
+        "surf board",
+        "surfing board"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 39,
+      "class_name": "tennis racket",
+      "selected_prompts": [
+        "racket",
+        "tennis paddle"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 40,
+      "class_name": "bottle",
+      "selected_prompts": [
+        "glass bottle",
+        "water bottle"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 41,
+      "class_name": "wine glass",
+      "selected_prompts": [
+        "wineglass",
+        "wine goblet"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 42,
+      "class_name": "cup",
+      "selected_prompts": [
+        "tea cup",
+        "coffee cup"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 43,
+      "class_name": "fork",
+      "selected_prompts": [
+        "table fork",
+        "metal fork"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 44,
+      "class_name": "knife",
+      "selected_prompts": [
+        "table knife",
+        "kitchen knife"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 45,
+      "class_name": "spoon",
+      "selected_prompts": [
+        "metal spoon",
+        "eating spoon"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 46,
+      "class_name": "bowl",
+      "selected_prompts": [
+        "dish bowl",
+        "serving bowl"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 47,
+      "class_name": "banana",
+      "selected_prompts": [
+        "yellow banana",
+        "banana fruit"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 48,
+      "class_name": "apple",
+      "selected_prompts": [
+        "red apple",
+        "green apple"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 49,
+      "class_name": "sandwich",
+      "selected_prompts": [
+        "sandwich bread",
+        "filled sandwich"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 50,
+      "class_name": "orange",
+      "selected_prompts": [
+        "orange fruit",
+        "ripe orange"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 51,
+      "class_name": "broccoli",
+      "selected_prompts": [
+        "broccoli head",
+        "green broccoli"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 52,
+      "class_name": "carrot",
+      "selected_prompts": [
+        "carrot root",
+        "orange carrot"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 53,
+      "class_name": "hot dog",
+      "selected_prompts": [
+        "hot dog bun"
+      ],
+      "selected_concept_ids": [
+        4
+      ]
+    },
+    {
+      "class_id": 54,
+      "class_name": "pizza",
+      "selected_prompts": [
+        "cheese pizza",
+        "pepperoni pizza"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 55,
+      "class_name": "donut",
+      "selected_prompts": [
+        "ring donut",
+        "glazed donut"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 56,
+      "class_name": "cake",
+      "selected_prompts": [
+        "layer cake",
+        "birthday cake"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 57,
+      "class_name": "chair",
+      "selected_prompts": [
+        "side chair",
+        "wooden chair"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 58,
+      "class_name": "couch",
+      "selected_prompts": [
+        "fabric couch",
+        "living room couch"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 59,
+      "class_name": "potted plant",
+      "selected_prompts": [
+        "houseplant"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 60,
+      "class_name": "bed",
+      "selected_prompts": [
+        "bed frame",
+        "single bed"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 61,
+      "class_name": "dining table",
+      "selected_prompts": [
+        "dining room table",
+        "dinner table"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 62,
+      "class_name": "toilet",
+      "selected_prompts": [
+        "toilet bowl",
+        "flush toilet"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 63,
+      "class_name": "tv",
+      "selected_prompts": [
+        "tv monitor",
+        "television monitor"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 64,
+      "class_name": "laptop",
+      "selected_prompts": [
+        "laptop pc",
+        "notebook computer"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 65,
+      "class_name": "mouse",
+      "selected_prompts": [
+        "pc mouse",
+        "wireless mouse"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 66,
+      "class_name": "remote",
+      "selected_prompts": [
+        "tv remote",
+        "remote control"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 67,
+      "class_name": "keyboard",
+      "selected_prompts": [
+        "pc keyboard",
+        "typing keyboard"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 68,
+      "class_name": "cell phone",
+      "selected_prompts": [
+        "mobile phone"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 69,
+      "class_name": "microwave",
+      "selected_prompts": [
+        "microwave unit",
+        "microwave oven"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 70,
+      "class_name": "oven",
+      "selected_prompts": [
+        "kitchen oven",
+        "stove oven"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 71,
+      "class_name": "toaster",
+      "selected_prompts": [
+        "bread toaster",
+        "toaster appliance"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 72,
+      "class_name": "sink",
+      "selected_prompts": [
+        "kitchen sink",
+        "bathroom sink"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 73,
+      "class_name": "refrigerator",
+      "selected_prompts": [
+        "refrigerator unit",
+        "fridge"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 74,
+      "class_name": "book",
+      "selected_prompts": [
+        "book volume",
+        "paperback book"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 75,
+      "class_name": "clock",
+      "selected_prompts": [
+        "wall clock",
+        "digital clock"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 76,
+      "class_name": "vase",
+      "selected_prompts": [
+        "glass vase",
+        "flower vase"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 77,
+      "class_name": "scissors",
+      "selected_prompts": [
+        "metal scissors",
+        "cutting scissors"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 78,
+      "class_name": "teddy bear",
+      "selected_prompts": [
+        "teddy plush"
+      ],
+      "selected_concept_ids": [
+        4
+      ]
+    },
+    {
+      "class_id": 79,
+      "class_name": "hair drier",
+      "selected_prompts": [
+        "hair dryer",
+        "hairdrier"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 80,
+      "class_name": "toothbrush",
+      "selected_prompts": [
+        "dental brush"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    }
+  ]
+}

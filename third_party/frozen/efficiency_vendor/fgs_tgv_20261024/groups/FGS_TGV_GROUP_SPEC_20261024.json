@@ -1,0 +1,37 @@
+{
+  "group_id": "fgs_mapped025_tgvraw_shared",
+  "members": [
+    "fgs_mapped025_then_tgv_raw",
+    "matched_fgs_author_mapped025"
+  ],
+  "module_path": "groups/fgs_tgv_group_20261024.py",
+  "factory": "build",
+  "global_parameters": {
+    "fgs_author_lambda": 900.0,
+    "fgs_opencv_lambda": 342.85714285714283,
+    "fgs_sigma_color_uint8": 25.5,
+    "fgs_iterations": 3,
+    "fgs_lambda_attenuation": 0.25,
+    "fgs_residual_strength": 0.25,
+    "tgv_alpha1": 0.1,
+    "tgv_alpha0": 0.2,
+    "tgv_iterations": 500,
+    "whole_group_cost_limit_seconds": 60.0
+  },
+  "source_sha256": {
+    "algorithms/fgs_tgv_20261024/evaluate_fgs_author_mapping.py": "163bc9969fa54cdae07c40740890790a1698fb1e7611fb58276ffe4942dcacc1",
+    "algorithms/fgs_tgv_20261024/fgs_mapped_then_tgv_20261024.py": "921883ead0cb71b952d791436431e59777c4e9476e2c85909f08e80082f54e7f",
+    "algorithms/fgs_tgv_20261024/LICENSE_TGV_UPSTREAM.txt": "79b4e2f56966cd4262c8ef4001b106cb425ede221826ee634db60f97e5eee49e",
+    "algorithms/fgs_tgv_20261024/operators.py": "09ab20f0e3918d42a565656dc9c74d0d2ee25c63d4d4f0d04b20af24cb3e0e39",
+    "algorithms/fgs_tgv_20261024/SOURCE_COPIES.json": "92d3b2791e0f2cf94f838db442790b8d59506e41735e99160cc012a17d61241f",
+    "algorithms/fgs_tgv_20261024/tgv_nvrtc_20261024.py": "bd11959b3f5c2974ae998cfcb44c4c7712235a2312780b9d955886f1eb37cce0",
+    "algorithms/fgs_tgv_20261024/tgv_nvrtc_compact_20261024.py": "2d8b095e5ee10921e5bb30c57d5e6e53634baacdd3293f9d087d37de17609942",
+    "algorithms/fgs_tgv_20261024/tgv_platform_loader_20261024.py": "f428483af89c5ca04aa5a973a10f5ee9722f7041475397445146f137bfe782df",
+    "algorithms/fgs_tgv_20261024/tgv_second_order.py": "dbec1633cb12cd6f16fcf8a6a246d99bacb2d82159a2c73f47bd68890c0b0961",
+    "groups/fgs_tgv_group_20261024.py": "18f0264631227746c60b4814f12941aecad63ca10a58aa8a319d23ea28871d8f",
+    "groups/FGS_TGV_SOURCE_SCOPE_20261024.json": "a42feb6a62a135e98fe7d72b0cbd9694c0b830f90cb338103fd0b61feb04280e"
+  },
+  "uses_cuda": true,
+  "development_evidence": "development/FGS_TGV_DEV800_SUMMARY_20261024.json",
+  "development_evidence_sha256": "f22ba91da98a9761a1af2145ecfd0cbe499ab7489eafcd1de64f77b6635e7604"
+}

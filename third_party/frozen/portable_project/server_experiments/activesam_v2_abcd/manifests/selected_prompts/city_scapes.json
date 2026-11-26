@@ -1,0 +1,226 @@
+{
+  "protocol": "stage10_frozen_text_only_hard_sdg_top2",
+  "dataset": "city_scapes",
+  "max_concepts_per_class": 5,
+  "max_auxiliaries": 2,
+  "use_sdg": true,
+  "delta": 0.0,
+  "concept_candidate_sha256": "75b5a0fbe2b4cec89e7e6625a263d9f1e1dca389b0f484894c6cf4e982882ba6",
+  "frozen_text_cache_sha256": "5ef5ac1679469ec4ea368741b68b43ad820f23ad211a66aac696729a7722f52c",
+  "classes": [
+    {
+      "class_id": 0,
+      "class_name": "road",
+      "selected_prompts": [
+        "paved road",
+        "asphalt road"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "sidewalk",
+      "selected_prompts": [
+        "pedestrian sidewalk",
+        "concrete sidewalk"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "building",
+      "selected_prompts": [
+        "house",
+        "architecture"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "wall",
+      "selected_prompts": [
+        "stone wall",
+        "brick wall"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 4,
+      "class_name": "fence",
+      "selected_prompts": [
+        "wood fence",
+        "wire fence"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "pole",
+      "selected_prompts": [
+        "sign pole",
+        "utility pole"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 6,
+      "class_name": "trafficlight",
+      "selected_prompts": [
+        "traffic light",
+        "stoplight"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "trafficsign",
+      "selected_prompts": [
+        "street sign",
+        "traffic sign"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 8,
+      "class_name": "tree",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 9,
+      "class_name": "grass",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 10,
+      "class_name": "sky",
+      "selected_prompts": [
+        "sky area",
+        "blue sky"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 11,
+      "class_name": "person",
+      "selected_prompts": [
+        "standing person",
+        "walking person"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 12,
+      "class_name": "rider",
+      "selected_prompts": [
+        "biker"
+      ],
+      "selected_concept_ids": [
+        3
+      ]
+    },
+    {
+      "class_id": 13,
+      "class_name": "car",
+      "selected_prompts": [
+        "passenger car",
+        "suv"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 14,
+      "class_name": "truck",
+      "selected_prompts": [
+        "delivery truck",
+        "pickup truck"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 15,
+      "class_name": "bus",
+      "selected_prompts": [
+        "city bus",
+        "transit bus"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 16,
+      "class_name": "train",
+      "selected_prompts": [
+        "rail train",
+        "freight train"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 17,
+      "class_name": "motorcycle",
+      "selected_prompts": [
+        "street motorcycle",
+        "sport motorcycle"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 18,
+      "class_name": "bicycle",
+      "selected_prompts": [
+        "pedal bicycle",
+        "pedal bike"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    }
+  ]
+}

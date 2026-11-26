@@ -1,0 +1,17 @@
+project_root: /path/to/activesam_v2_abcd
+data:
+  voc21: /path/to/ovss_datasets/VOC2012
+  context60: /path/to/ovss_datasets/VOC2010
+  coco_object: /path/to/ovss_datasets/COCOObject
+  voc20: /path/to/ovss_datasets/VOC2012
+  context59: /path/to/ovss_datasets/VOC2010
+  coco_stuff164k: /path/to/ovss_datasets/COCOStuff
+  city_scapes: /path/to/ovss_datasets/Cityscapes
+  ade20k: /path/to/ovss_datasets/ADEChallengeData2016
+  coco_train2017: /path/to/coco/train2017
+sam3_checkpoint: /path/to/sam3.pt
+output_root: /path/to/output
+cache_root: /path/to/cache
+signature_root: /path/to/output/calibration
+num_workers: 4
+device: cuda

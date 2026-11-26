@@ -1,0 +1,20 @@
+{
+  "method_name": "slot_matched_role_context",
+  "frozen_reference_registration_sha256": "2d0a8bedc8f34851e1bc6d2a637e8217e19b94b69a0f4e73737801c73bfb2f46",
+  "source_sha256": {
+    "slot_matched_context.py": "afec5066bdd3a2c3163d22ae133ff2d929a75fd52abf28858076249c392ecadf",
+    "role_context.py": "f7c56a06755089c623765a0516347159204debe90aaf737d2321ca28a1a15338"
+  },
+  "parameters_changed_in_expansion": false,
+  "method_specification": {
+    "name": "slot_matched_role_context",
+    "routing": "A<-Q1,Q2; Q1<-A,Q2; Q2<-A,Q1; same deduplication and frozen selection as earlier role experiment",
+    "content": "Replace only original unmasked WordNet slots, in deterministic complementary role order",
+    "projection": "Original hypernym projection(mean_token_embedding), no cosine/softmax multiplier",
+    "fallback": "Keep exact original slot if no available complementary text; never unmask an original empty slot",
+    "neighbors": "Exact original neighbors; total slots and padding masks unchanged for each A/Q role",
+    "scope": "CPE content-only paired control; AWMs selection/weights, EPG algorithm, BG, FP16 unchanged",
+    "acceptance": "Development falsification only; no parameter search or formal noninferiority claim"
+  },
+  "expansion_registration_sha256": "acb39c86679bf54abd39dae204e15decc222b769ba940bfc130ac1b377e7b901"
+}

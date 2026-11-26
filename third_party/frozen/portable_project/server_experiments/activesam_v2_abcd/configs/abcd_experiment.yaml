@@ -1,0 +1,27 @@
+protocol: ACTIVE_SAM_V2_MAIN_TABLE_MIGRATION
+rows:
+  A: {method: v2, signature: official, enabled: true}
+  B: {method: v2, signature: generated_v2_2k, enabled: true}
+  C: {method: v2_awm, signature: generated_awm_2k, enabled: true}
+  D: {method: v2_awm_fasc, signature: generated_awm_fasc_2k, enabled: true}
+awm:
+  anchor_weight: 0.5
+  q1_weight: 0.25
+  q2_weight: 0.25
+  one_aux_anchor_weight: 0.75
+  one_aux_weight: 0.25
+  tunable: false
+fasc:
+  mode: frozen_stage37
+  compatibility_required: true
+  compatibility_manifest: manifests/fasc_v1_compatibility.json
+calibration:
+  images: 2000
+  official_pool_stride: 12
+  selection: deterministic_evenly_spaced
+  checkpoint_interval: 50
+  gt_allowed: false
+evaluation:
+  datasets: [voc21, context60, coco_object, voc20, context59, coco_stuff164k, city_scapes, ade20k]
+  mabc_allowed: false
+  ecd_tuning_allowed: false

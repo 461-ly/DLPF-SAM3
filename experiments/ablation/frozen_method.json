@@ -1,0 +1,94 @@
+{
+  "schema": "SPE_K3_MODULE_ABLATION_V1",
+  "frozen_full_method": {
+    "method": "complement_relation_safe_k3",
+    "core_sources": {
+      "complement_relation.py": "41e475596662b50a869cd3f33ab812292fdeb237f9cf8caf248941ba25933ed0",
+      "context_cache.py": "c10a0cbd196eb9969cc05f01d0031a94c010fe723ee68abddb9605117312fe58",
+      "relation_context.py": "ad0fee622ff24bf86b4622eac3af346b72bb9061af1a7ff6c05ec79713221c20"
+    },
+    "description": {
+      "method": "complement_relation_safe_k3",
+      "own_cue": "Unweighted mean of other same-class descriptions among Anchor/Q1/Q2/Q3, current text excluded; absent means zero+masked",
+      "references": "2 cosine-nearest class prototypes; each mean of frozen A aliases and Q; equal reference weight 1/2 before projection",
+      "same_rule_for_A_Q": true,
+      "WordNet_in_new_builder": false,
+      "original_context_tokens_or_masks_read": false,
+      "AWM_frozen": true,
+      "ECD": false,
+      "FP16": true,
+      "GT_in_inference": false,
+      "K3_prompt_selection": "Verified safe_k3 plan from completed 2026-11-18 K=2/3/4 Full8 ablation; first two descriptions retain frozen hard-SDG order",
+      "source_sha256": {
+        "relation_context.py": "ad0fee622ff24bf86b4622eac3af346b72bb9061af1a7ff6c05ec79713221c20",
+        "complement_relation.py": "41e475596662b50a869cd3f33ab812292fdeb237f9cf8caf248941ba25933ed0",
+        "context_cache.py": "c10a0cbd196eb9969cc05f01d0031a94c010fe723ee68abddb9605117312fe58",
+        "run_dev800.py": "6081be48df3ff3aa715b976952a6329bd392a25dbae5c56344a3686f84019847",
+        "launch_dev800.py": "6ce4e928b380fb4b3940b41c6075a3214bf4cb197bf757037e86b2d9f94a8b9e"
+      },
+      "dev800_registration_sha256": "f36fa7380fa5d4abbbc25022a6481950573a44bb08b1dbb4c9b4ade1b9ece625"
+    },
+    "DEV800_K2_context_result_NOT_K3": {
+      "original_miou": 63.43265512331395,
+      "miou": 63.41407168516461,
+      "delta": -0.018583438149337717,
+      "fixed_original_classes_miou": 63.41407168516461,
+      "fixed_delta": -0.018583438149337717,
+      "global_pixel_counts": {
+        "fix": 149260,
+        "break_count": 259470,
+        "neutral": 285053,
+        "net": -110210,
+        "changed": 693783,
+        "valid_pixels": 317518543
+      }
+    },
+    "scope": "Single complete method with safe K3. Historical Full8 comparison only; no same-run original baseline.",
+    "deployed_method": "new_context_safe_K3_AWM_GVRR",
+    "dev800_result_scope": "The retained DEV800 result describes K2 CPE replacement + AWM only, without GVRR. It is NOT a result for this K3 complete-method run.",
+    "WordNet_queries_forbidden": true,
+    "GVRR_frozen": true
+  },
+  "arms": {
+    "M0": {
+      "SPE": false,
+      "AWM": false,
+      "GVRR": false,
+      "acceleration": false,
+      "readout": "SAM3 full decoder for every frozen vocabulary prompt; common OVSS head, alias, and background readout"
+    },
+    "M1": {
+      "SPE": true,
+      "AWM": false,
+      "GVRR": false,
+      "acceleration": true,
+      "SPE_text_inventory": "safe K3"
+    },
+    "M2": {
+      "SPE": false,
+      "AWM": true,
+      "GVRR": false,
+      "acceleration": true,
+      "auxiliary_maximum": 3
+    },
+    "M3": {
+      "SPE": true,
+      "AWM": true,
+      "GVRR": false,
+      "acceleration": true,
+      "auxiliary_maximum": 3
+    },
+    "M4": {
+      "SPE": true,
+      "AWM": true,
+      "GVRR": true,
+      "acceleration": true,
+      "auxiliary_maximum": 3
+    }
+  },
+  "acceleration": "Frozen low-resolution EPG preview and full-resolution EPG screening",
+  "background": "BG0.4 on voc21/context60/coco_object; Raw Argmax on the remaining five",
+  "numeric": "Frozen Turing FP16 wrapper and bounded execution; frozen FP32 GVRR",
+  "fixed_metric": "M0 union-positive class set, independently per dataset",
+  "inference_GT_read": false
+}

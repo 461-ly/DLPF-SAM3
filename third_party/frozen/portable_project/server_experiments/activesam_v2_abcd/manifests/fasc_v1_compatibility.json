@@ -1,0 +1,45 @@
+{
+  "compatible": true,
+  "status": "FASC_V2_COMPATIBLE",
+  "proof": "adapter argmax vs frozen Stage37 pre-MABC winner",
+  "images": 192,
+  "pixels": 108028850,
+  "argmax_mismatch": 0,
+  "per_dataset": {
+    "ade20k": {
+      "images": 32,
+      "pixels": 9132094,
+      "argmax_mismatch": 0
+    },
+    "context59": {
+      "images": 32,
+      "pixels": 5590200,
+      "argmax_mismatch": 0
+    },
+    "coco_stuff": {
+      "images": 32,
+      "pixels": 8881148,
+      "argmax_mismatch": 0
+    },
+    "cityscapes": {
+      "images": 32,
+      "pixels": 67108864,
+      "argmax_mismatch": 0
+    },
+    "coco_object": {
+      "images": 64,
+      "pixels": 17316544,
+      "argmax_mismatch": 0
+    }
+  },
+  "legacy_fasc_sha256": "169463b5ca3565f0ebc0c07de15834470faffac3886c843232e4eab9ab32e668",
+  "bundled_frozen_sources": {
+    "adapters/frozen_stage37/fasc.py": "169463b5ca3565f0ebc0c07de15834470faffac3886c843232e4eab9ab32e668",
+    "adapters/frozen_stage37/feature_affinity.py": "245c97b0c34a0430655ee3537e1d71c50143c1f8101f369084bc2b90b5bd5cee",
+    "adapters/frozen_stage37/spatial_mean.py": "b5572404184533b5a9b778f6120020980dff8c5d6f9ac1c6fb35604369554150"
+  },
+  "adapter_rule": "eligible boundary: exact frozen G_c for candidates and zero for non-candidates; non-eligible: unchanged AWM tensor",
+  "new_threshold": false,
+  "hard_label_injection": false,
+  "post_ecd_rewrite": false
+}

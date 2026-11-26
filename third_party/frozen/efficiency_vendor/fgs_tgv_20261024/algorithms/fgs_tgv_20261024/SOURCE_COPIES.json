@@ -1,0 +1,23 @@
+{
+  "status": "EXACT_SOURCE_COPIES_NOT_GPU_QUALIFIED",
+  "source_root": "E:\\research\\SAM3-OVSS-contact\\experiments\\second_module_sprint\\standard_postprocess_20261020",
+  "source_sha256": {
+    "fgs_mapped_then_tgv_20261024.py": "921883ead0cb71b952d791436431e59777c4e9476e2c85909f08e80082f54e7f",
+    "evaluate_fgs_author_mapping.py": "163bc9969fa54cdae07c40740890790a1698fb1e7611fb58276ffe4942dcacc1",
+    "tgv_nvrtc_compact_20261024.py": "2d8b095e5ee10921e5bb30c57d5e6e53634baacdd3293f9d087d37de17609942",
+    "tgv_nvrtc_20261024.py": "bd11959b3f5c2974ae998cfcb44c4c7712235a2312780b9d955886f1eb37cce0",
+    "tgv_second_order.py": "dbec1633cb12cd6f16fcf8a6a246d99bacb2d82159a2c73f47bd68890c0b0961",
+    "tgv_platform_loader_20261024.py": "f428483af89c5ca04aa5a973a10f5ee9722f7041475397445146f137bfe782df",
+    "LICENSE_TGV_UPSTREAM.txt": "79b4e2f56966cd4262c8ef4001b106cb425ede221826ee634db60f97e5eee49e"
+  },
+  "FGS_source_handling": "Original evaluation source is read only as AST; only build and filtered_channel are compiled. No evaluator import, GT loading or framework execution.",
+  "TGV_platform": "On Windows do not hook; on Linux hook only isolated copied fused module _kernels. No original module edits.",
+  "upstream_license": {
+    "url": "https://raw.githubusercontent.com/kbredies/tgv_pycuda/9cd20ec40b2874ba610b570f77be0c49e91581e2/LICENSE",
+    "sha256": "79b4e2f56966cd4262c8ef4001b106cb425ede221826ee634db60f97e5eee49e"
+  },
+  "copied_models": false,
+  "copied_data": false,
+  "copied_cache": false,
+  "copied_environment": false
+}

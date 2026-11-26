@@ -1,0 +1,908 @@
+{
+  "frozen_files": [
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/algorithms/fgs_tgv_20261024/LICENSE_TGV_UPSTREAM.txt",
+      "sha256": "79b4e2f56966cd4262c8ef4001b106cb425ede221826ee634db60f97e5eee49e"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/algorithms/fgs_tgv_20261024/SOURCE_COPIES.json",
+      "sha256": "92d3b2791e0f2cf94f838db442790b8d59506e41735e99160cc012a17d61241f"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/algorithms/fgs_tgv_20261024/evaluate_fgs_author_mapping.py",
+      "sha256": "163bc9969fa54cdae07c40740890790a1698fb1e7611fb58276ffe4942dcacc1"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/algorithms/fgs_tgv_20261024/fgs_mapped_then_tgv_20261024.py",
+      "sha256": "921883ead0cb71b952d791436431e59777c4e9476e2c85909f08e80082f54e7f"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/algorithms/fgs_tgv_20261024/operators.py",
+      "sha256": "09ab20f0e3918d42a565656dc9c74d0d2ee25c63d4d4f0d04b20af24cb3e0e39"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/algorithms/fgs_tgv_20261024/tgv_nvrtc_20261024.py",
+      "sha256": "bd11959b3f5c2974ae998cfcb44c4c7712235a2312780b9d955886f1eb37cce0"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/algorithms/fgs_tgv_20261024/tgv_nvrtc_compact_20261024.py",
+      "sha256": "2d8b095e5ee10921e5bb30c57d5e6e53634baacdd3293f9d087d37de17609942"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/algorithms/fgs_tgv_20261024/tgv_platform_loader_20261024.py",
+      "sha256": "f428483af89c5ca04aa5a973a10f5ee9722f7041475397445146f137bfe782df"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/algorithms/fgs_tgv_20261024/tgv_second_order.py",
+      "sha256": "dbec1633cb12cd6f16fcf8a6a246d99bacb2d82159a2c73f47bd68890c0b0961"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/development/FGS_TGV_DEV800_SUMMARY_20261024.json",
+      "sha256": "f22ba91da98a9761a1af2145ecfd0cbe499ab7489eafcd1de64f77b6635e7604"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/groups/FGS_TGV_GROUP_SPEC_20261024.json",
+      "sha256": "30c1aeeaa46bbd51036fb8b53d46fe1f91cd6c35785a46badf7f2e3189eeb179"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/groups/FGS_TGV_SOURCE_SCOPE_20261024.json",
+      "sha256": "a42feb6a62a135e98fe7d72b0cbd9694c0b830f90cb338103fd0b61feb04280e"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/groups/fgs_tgv_group_20261024.py",
+      "sha256": "18f0264631227746c60b4814f12941aecad63ca10a58aa8a319d23ea28871d8f"
+    },
+    {
+      "path": "efficiency_vendor/fgs_tgv_20261024/server_paths.json",
+      "sha256": "55610328de92e74272885f1cbb8fd20a67f8d8df80b08a93aa1475c0b0c41a31"
+    },
+    {
+      "path": "efficiency_vendor/round2_full8_proof/executor.py",
+      "sha256": "00070c5a2273aa5875d5d978fe5b505d9b31034dd963731388d08d2e5abf6a4f"
+    },
+    {
+      "path": "efficiency_vendor/round2_full8_proof/groups/FGS_TGV_GROUP_SPEC_20261024.json",
+      "sha256": "2a5608d657091aecddb162a38e57f264c085fcc4cca38f8f7acd78dfb995283e"
+    },
+    {
+      "path": "efficiency_vendor/round2_full8_proof/groups/fgs_tgv_group_20261024.py",
+      "sha256": "0df1569d1330625880c6b7bc7e4bd1a3f1bb341e04c539f88bdb8232cdf9b834"
+    },
+    {
+      "path": "efficiency_vendor/round2_full8_proof/server_paths.json",
+      "sha256": "3de82bf554f4975680de20980206502ec33cc66c4fb0b0d2d0afc764f08e834b"
+    },
+    {
+      "path": "portable_project/experiments/cpe_simplification_20261110/FROZEN_CPE.json",
+      "sha256": "e554cd95fe30c148cbf89bda7fab8fd6428c3e1bf8eb579ce106e19241ad3abf"
+    },
+    {
+      "path": "portable_project/experiments/cpe_simplification_20261110/checkpoint_io.py",
+      "sha256": "d98e5d08920d329ab4e44b67164c2dd08318103c67606de73266028c2e53684c"
+    },
+    {
+      "path": "portable_project/experiments/cpe_simplification_20261110/dev800_validation/bounded_heads.py",
+      "sha256": "ae5baf28ff849cd81759a273530b8762387690f94ebdf9f49415d51f2fbb84b3"
+    },
+    {
+      "path": "portable_project/experiments/cpe_simplification_20261110/dev800_validation/bounded_segmentation.py",
+      "sha256": "9e12e5a17e08b80e057c78a6dfd0c13017c2e857ebc438c6ba089c11ff95c662"
+    },
+    {
+      "path": "portable_project/experiments/cpe_simplification_20261110/evaluate.py",
+      "sha256": "ce61ef6cdb1b092d4f1ac8ae4300800b6cb6f37d49774a246e8d8c841b13f9f2"
+    },
+    {
+      "path": "portable_project/experiments/cpe_simplification_20261110/role_context.py",
+      "sha256": "f7c56a06755089c623765a0516347159204debe90aaf737d2321ca28a1a15338"
+    },
+    {
+      "path": "portable_project/experiments/cpe_simplification_20261110/run_pilot_a10.py",
+      "sha256": "ef848ac687292e6a7b4ef68c89ef763f475e17e120e5889afac9e112a1eb15fe"
+    },
+    {
+      "path": "portable_project/experiments/cpe_simplification_20261110/slot_matched_context.py",
+      "sha256": "afec5066bdd3a2c3163d22ae133ff2d929a75fd52abf28858076249c392ecadf"
+    },
+    {
+      "path": "portable_project/experiments/description_relation_context_20261112/complement_relation.py",
+      "sha256": "41e475596662b50a869cd3f33ab812292fdeb237f9cf8caf248941ba25933ed0"
+    },
+    {
+      "path": "portable_project/experiments/description_relation_context_20261112/context_cache.py",
+      "sha256": "c10a0cbd196eb9969cc05f01d0031a94c010fe723ee68abddb9605117312fe58"
+    },
+    {
+      "path": "portable_project/experiments/description_relation_context_20261112/relation_context.py",
+      "sha256": "ad0fee622ff24bf86b4622eac3af346b72bb9061af1a7ff6c05ec79713221c20"
+    },
+    {
+      "path": "portable_project/experiments/description_relation_context_20261112/standalone_init.py",
+      "sha256": "94a9f95beb8525f73b5460485d6f6341b03677345a1869a2b00cf1745b59c1a8"
+    },
+    {
+      "path": "portable_project/experiments/second_module_sprint/crop_selection_ablation_20261018/crop_method.py",
+      "sha256": "64ab7c713940bbe503e88b6e2573962faffc1a1da81068d2584eb0c6ed7ca4a8"
+    },
+    {
+      "path": "portable_project/experiments/second_module_sprint/multiview_consistency_20261017/common.py",
+      "sha256": "2d16039cda15144bbfa0b0bb4d12843c57bc22c5a508b7c007d8c09d086aca71"
+    },
+    {
+      "path": "portable_project/experiments/second_module_sprint/multiview_consistency_20261017/input_contract.json",
+      "sha256": "dd2c17f520bc70ac63562b8975631573898e0e85a22d7146f66403485f81b36d"
+    },
+    {
+      "path": "portable_project/experiments/second_module_sprint/multiview_consistency_20261017/method.py",
+      "sha256": "abd8e28a5a3c3d14f80c4d998b9a0d6c676b1cb77670f7958ad4730e5fea8ed4"
+    },
+    {
+      "path": "portable_project/experiments/second_module_sprint/multiview_consistency_20261017/worker.py",
+      "sha256": "d96c401035a59fa56b84d06bdc1904a2f5c4682e05f870239cc81906612d9910"
+    },
+    {
+      "path": "portable_project/experiments/second_module_sprint/tta_formal_20261020/artifact_io.py",
+      "sha256": "456cfa2f584854fca39b26be7976e04e83bed793c37a65c977d4c45991ccd7ab"
+    },
+    {
+      "path": "portable_project/experiments/second_module_sprint/tta_formal_20261020/evaluate.py",
+      "sha256": "91a350d3b559f4d811e4a0e2e62ac009e7dd6fa1e2a7fb7a19f29c149e17874f"
+    },
+    {
+      "path": "portable_project/experiments/second_module_sprint/tta_formal_20261020/evaluation_gt.py",
+      "sha256": "e38a8c5cc6d5699d74800469706dc7079522e052ca454d86738ec333913080e5"
+    },
+    {
+      "path": "portable_project/experiments/second_module_sprint/tta_formal_20261020/runtime_support.py",
+      "sha256": "77c64af3ef1e2cf6695229490828535d690353820abf8c31db7871320b3f4694"
+    },
+    {
+      "path": "portable_project/experiments/second_module_sprint/tta_formal_20261020/tta.py",
+      "sha256": "fe2c0b740b0589808d2b54c56f2b363d9dab6fba393542894de008f64bb74332"
+    },
+    {
+      "path": "portable_project/experiments/second_module_sprint/tta_formal_20261020/worker.py",
+      "sha256": "1bbe65239007ea11479ed6ecaf368a57ccf87fb72bbdb144dcbbfd37843e5882"
+    },
+    {
+      "path": "portable_project/mmcv_ops_compat.py",
+      "sha256": "8e3868a02496e9564d80eb84148fc909b60ce2663020ea8d9b7359e5da2ad151"
+    },
+    {
+      "path": "portable_project/run_turing_fp16.py",
+      "sha256": "1245a098f7eab06d84ad6725903186037e8efa6122f9fa594bcb40bd4f1658de"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/.gitattributes",
+      "sha256": "309d127d35482f557712c6022724953786d8d4847e95c3641a6248573a9b0b87"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/.gitignore",
+      "sha256": "e45e214a533d1c00fcfa9a7fb285c614c87a93db3efdb97affcc532a49e125f6"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/README_SERVER.md",
+      "sha256": "9fbcd66f376ea4a691363ae3f691d8a7001ce7b94c2a01d539df191f65461949"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/SERVER_BUNDLE_MANIFEST.txt",
+      "sha256": "73344dd327c81092e0513df89c7bfd534943d985c2437e55be6ea3fd12d520bc"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/SERVER_CHECKLIST.md",
+      "sha256": "64015c458b4443854bf9d83122b7b86d5ed25ea81f6a6ed48e854dc05127fd59"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/adapters/__init__.py",
+      "sha256": "02cdfd319d3928fefae774c37523693bc34cadb36189b5b467b425b09da1c0db"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/adapters/frozen_stage37/__init__.py",
+      "sha256": "c41c57fa646392b38edd43e7ac7896577d192fc4be4c2295159973dbfbb23f69"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/adapters/frozen_stage37/fasc.py",
+      "sha256": "169463b5ca3565f0ebc0c07de15834470faffac3886c843232e4eab9ab32e668"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/adapters/frozen_stage37/feature_affinity.py",
+      "sha256": "245c97b0c34a0430655ee3537e1d71c50143c1f8101f369084bc2b90b5bd5cee"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/adapters/frozen_stage37/spatial_mean.py",
+      "sha256": "b5572404184533b5a9b778f6120020980dff8c5d6f9ac1c6fb35604369554150"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/configs/abcd_experiment.yaml",
+      "sha256": "37d222ec70cf053fc4f18cc2bbb8f1e08cbc764c7a146d6f42ae84d92dfb98b3"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/configs/server_paths.example.yaml",
+      "sha256": "2471feab193f33315d0f54737ed1bcc3a41eb58fd45ff21a5a2f72293cc394c2"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/CALIBRATION_MANIFEST_README.md",
+      "sha256": "dd2e0c0b4edcdbf424989ce852e4739cd7b3e75b4a584477bbe74b2842192227"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/conceptbank_candidates/cls_ade20k.txt",
+      "sha256": "e86fcb8234ba6d0dcbd4c04a8d5500d7143b483ce1931b50565836d2b909303d"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/conceptbank_candidates/cls_city_scapes.txt",
+      "sha256": "75b5a0fbe2b4cec89e7e6625a263d9f1e1dca389b0f484894c6cf4e982882ba6"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/conceptbank_candidates/cls_coco_object.txt",
+      "sha256": "0eb3e1bacbf11ea486e50486934b5c6a5bb17d771de2c07f2f765fa0435ea248"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/conceptbank_candidates/cls_coco_stuff.txt",
+      "sha256": "f4ea41be890a697f0006879716eeca5872378d993fa4920df2dc8541e9dde426"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/conceptbank_candidates/cls_context59.txt",
+      "sha256": "80200c945972db5cbe41b8f65bc55c8eeeae047193a7ff9f430500e268b19be1"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/conceptbank_candidates/cls_context60.txt",
+      "sha256": "b59214ef18ffe749fe424b6496987c486a8317ee98bc38173212aee4e6cf6277"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/conceptbank_candidates/cls_voc20.txt",
+      "sha256": "a6e03754b28b65bd5c89b98c74b3eb4c1d168981fed02054e962d2485933ddcd"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/conceptbank_candidates/cls_voc21.txt",
+      "sha256": "c1664febe4070619b607420325dca2efcb8d3fad5bb0cee128f45d0751e03369"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/fasc_v1_compatibility.json",
+      "sha256": "9f33a4ab20176462f47c6715fa78a7cdeabf86fbc0733217f43a408c1231e76b"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/score_provenance.json",
+      "sha256": "f5cf2e405fe31ac0f69f594a0dd7c756d7f2249e3ad01028edc64141de10e618"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/selected_prompts/ade20k.json",
+      "sha256": "b5ceeb4d972a5f6209dadb5f92ccf20859d6e96d7e01980116f860c16cd2ae40"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/selected_prompts/city_scapes.json",
+      "sha256": "fd17942b465c15fb93697586976cbea9bcbaea252d07e6c05d2f5ea74b342958"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/selected_prompts/coco_object.json",
+      "sha256": "bcda501bd6e8d95a3ae038aceb7b98a7a60a69c2f5ad735fe2c5883e0175e488"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/selected_prompts/coco_stuff164k.json",
+      "sha256": "79822d3b2dd631bfb15256a8411193b238ed2c98bbf1bd88727cc15c5789a76c"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/selected_prompts/context59.json",
+      "sha256": "ce0dfd629f9dbb18583ad4873dde0ddedc1a2cbecb4b31644693f3500bd36387"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/selected_prompts/context60.json",
+      "sha256": "aaa17514bd8f1f1d6e43f97da3818daeb304e784dc236a78530aa0c5b351a278"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/selected_prompts/voc20.json",
+      "sha256": "b3a606984a8453c8c56739b6bfd643beb810f89537b9a9cc23b5aac3b1d73eb1"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/selected_prompts/voc21.json",
+      "sha256": "4bd1cbc0e2d509c90e08106933edf1661ebeb1d6b29555aa850f7014cbdd5633"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/manifests/upstream_provenance.json",
+      "sha256": "c3e3ca3aaa70b4971b96e79179024094c4e3bcb73dd32870a47b09fe048b419d"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/requirements_bundle.txt",
+      "sha256": "5b56b2c784218a7219286ef4b79d66dfa34bd664d22b05cc5869c6d8f42b9126"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/run_all.sh",
+      "sha256": "319955a307daf14dcc68f53460204e617b8c42b4352cb37ff0b459f8535be5df"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/run_calibration.sh",
+      "sha256": "1eb2781e7da5fbace887556b4928144b3623dc35388d0fdfd3ce268ab90c7f68"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/run_full8.sh",
+      "sha256": "94ddacbf048eedf6157b9463c10e148d9257450e546270c4430512c639799442"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/_bootstrap.py",
+      "sha256": "ba63fc8f5c871e060cc5cbd1a841abbc16666de4910303b37a761e36ac3b5393"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/build_calibration_manifest.py",
+      "sha256": "3ae273d13b8ed7a0be34b38f34998f803a02ae48225465eb65e00eb288845309"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/build_run_provenance.py",
+      "sha256": "f4574ee971bb4dbb30d486251d264df196387da7474a4dc69374e9bdeeb56288"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/build_server_bundle.py",
+      "sha256": "bcfe40e5a76939c33d8d428507cbe23f7a9a780631eb457478ec11000e67c215"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/build_upstream_provenance.py",
+      "sha256": "b98d3ceab16d1255e1a89c1584f0e55d31a8baa1192977ed40dd2f90cc23c4c0"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/calibrate_abcd.py",
+      "sha256": "62bc064b16b2040186d6aa3f09ea2ce9b47ec3200c0fe1066631053ff51bc1c5"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/dry_run.py",
+      "sha256": "39dfe6bddeea7b6e1712ddf315c6d305179a0ed4b2bdedd3acdc69542a468a7a"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/eval_abcd_full8.py",
+      "sha256": "fdb299fe3152aaae2fa244e68d903f9d4512bf70fb87fbea3d63dfebb206a7b5"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/fresh_output.py",
+      "sha256": "d2333bec45f4b492ca12c0407a644c5f60a3c2cd9eda69bb272cba7cc92ad2ff"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/generate_run_report.py",
+      "sha256": "18dcdcdeb82a4f7b6f5fa2dfec94a9971337bd722a3b284a68c37633b6d7b985"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/make_main_table.py",
+      "sha256": "ab60d4e590623771e6081e2aa07f9bd3fa4202af6f0c5a2d366ba14fe17434ca"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/validate_bundle.py",
+      "sha256": "f185f3c3ac666929ac7324b7ae83397e8a737cb9f54c1b20af17c34c3dd41f3a"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/validate_server.py",
+      "sha256": "b6ccafc88c2e328a98a76636030a2e7cd308915e2bbafca1137e811d117d5a22"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/validate_signatures.py",
+      "sha256": "4d9bb8305e8c78c93ab9fe824f51ec37a8c836e34f2da859a84781d99f9e936e"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/scripts/verify_official_signatures.py",
+      "sha256": "f0346360d8df0d039d0be7809b2e28cfcedc1e72feb96d21ce0018520f11cd5d"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/__init__.py",
+      "sha256": "f4e9a9ff07072f71b04af5e9e9c6586c41198bc5bb475fede3aae73f8cc94343"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/aggregate.py",
+      "sha256": "5f408abf3950a23fb536e5406e9a3101b80a6fd7deb62b04124748592a058c93"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/calibration.py",
+      "sha256": "1b35c909813c38d06d2dabb2db41a90d6e0a622a242acf87fffb460aa3b15600"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/config.py",
+      "sha256": "212c578389e5da3acadcbe9f62f82d6aa04cc83f884a1302b306a27460925acf"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/constants.py",
+      "sha256": "fa59b75136cd4a6956203f7cee2cd0bf37ea83f079cecee753a22a3b52ece669"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/evaluation.py",
+      "sha256": "ad39041a1d66c25a82c64d3f83c1f1d1f2901ff73aa6825ee9fb113484c1b5fa"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/fasc_adapter.py",
+      "sha256": "42f3dfaa7824c0b0286ade88b8c6440bf40236cb075087c202355bc3211553ba"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/fusion.py",
+      "sha256": "7c3c8904ad5c009d5a1dabd83864ca219ad5055ce802c2389af64ee8e1944996"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/gt_guard.py",
+      "sha256": "14f89326a407033c79e558336076bc6ffdaa6f83c2ded161c5f23c87a7e4a4e8"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/manifest.py",
+      "sha256": "a1d642c98d54638bc022b552d4327b346cc588a68f50dc88c52b08a362f3d2f2"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/metrics.py",
+      "sha256": "839a7a5a117c9ccba8f9905cd918bcd4fe490cd4a784ef963b944351b4e43973"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/model_factory.py",
+      "sha256": "9be0c83132c7697537bc7c823d366788be551edf59ecd72a1d0851a6b6aecbcb"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/official.py",
+      "sha256": "4e31a4f4984a9a1e6f20b2a7ca1af9f6a26cfc13041e7bf57fa5aa8aedf888e4"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/prompt_manifest.py",
+      "sha256": "6d72eaa3b5f30bc780f33740dd02da3449a26723b1647ae50b0fe65eecbe9c12"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/provenance.py",
+      "sha256": "26782fef6d5c2c33a0a351a4548913d0f0c314bec15bce2f40d0a633ea64a87c"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/resume.py",
+      "sha256": "75e824d404ebc6bcaacd1b5d46dd3931e9bd958ce603eb0dd926f77402daa018"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/signature_state.py",
+      "sha256": "f66e27422ac126bb34cbc2f82cda88ffe0931f9715d64c1d85f19d96a1730260"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/src/abcd/v2_adapter.py",
+      "sha256": "0eed8c63f594b677195492082d183507a04fe431cc0f4a11efa227d10f70e842"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/tests/conftest.py",
+      "sha256": "3a85da7c3eb919983dbe6fd77e48ae57e54ad68f8067ea674a6e1c09f16a906e"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/tests/test_fusion_and_fasc.py",
+      "sha256": "92563eaf6ea61bd07e02794a85d37c14f78e30fbef5d7621c7635f173b7484f0"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/tests/test_manifest_resume_guard.py",
+      "sha256": "c4959a73a731b464ac5a4471cc9ee8208de94a0bd2e741aa13b23ffd9490a2f0"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/tests/test_official_and_config.py",
+      "sha256": "2a1fae4bf663e0b8dd643c9c66b38f177095d0c2891d577e8790823895d00970"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/tests/test_shared_forward_and_aggregate.py",
+      "sha256": "f735156939cf9f0a122304cece5a35204e7dbd9f5654e795b795b95dacb367ae"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/validate_server.sh",
+      "sha256": "216fe08d4a39438edd496d3774bb76e3f5e2a76372b029458614fbce6c582953"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/.gitignore",
+      "sha256": "b786bf5631ba3d375ecbfd7b6865a77fc8afa41c50bb249b59a3ceddc7db8f92"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/LICENSE",
+      "sha256": "ba16717dd3f4968f946299e60f017f6e78944543366fa3bdf0ca73de682c8a0e"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/README.md",
+      "sha256": "e35126838dd77198f93bdae44ae2a8bf36b856c2d9e5e1a4a5e4711a0a4da9a5"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/__init__.py",
+      "sha256": "92362bf2d103f2f3d2c51261bfd97eb890e8a7f10f74a711a71ad42cdbf88552"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/corruption.py",
+      "sha256": "541c6cda9cdd7d2b33093bae0655d6dcaf3e6568f6f3192f3820283200f4479f"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/datasets.py",
+      "sha256": "301704b8a6b71a6684d7fd7d385265f69ecb8509cbf7900799b1074dcc31b39f"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/ecd.py",
+      "sha256": "ad7ed51d62f1d1cf1326d27f2d2e56cc66b7ea87bb30b61537deba000996e2e0"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/imagecorruptions/__init__.py",
+      "sha256": "daab190bfd9f6ee0e97fb1af2feb74a5cc5ddd87475d0912250a67a49f76edcb"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/imagecorruptions/corruptions.py",
+      "sha256": "88796f7691674848d4b750b90e5e5bb65cb142498f98a5ea34de1c1d85ba4bc3"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/imagecorruptions/frost/frost1.png",
+      "sha256": "ff9f907860bd7a835d459e32f9d588062b7f61ee267343cc7222b56753a14755"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/imagecorruptions/frost/frost2.png",
+      "sha256": "fe211a89b336999c207a852ce05818d4545d0b57c5beadd824b4cc9d9a9b6137"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/imagecorruptions/frost/frost3.png",
+      "sha256": "2d0d50b4a9bb213f38b024ef7768731bb83cc08d2f26b5766bbc167cdfa0e504"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/imagecorruptions/frost/frost4.jpg",
+      "sha256": "3f8b91ca1a9fa7167b09e773da53f5ae60d0a1fd88f02a783f6e328a72887f6e"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/imagecorruptions/frost/frost5.jpg",
+      "sha256": "5fc6a19df4a429ba68abdcc8f8a4278d4c9f81c9ccafd2c92ab0c8cf8992ebd2"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/imagecorruptions/frost/frost6.jpg",
+      "sha256": "1f92b2f48408748085b68dd81d816ef239f42cef3029c25d041fcb6760fb4f25"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/metrics.py",
+      "sha256": "874c07b023f3a8d00521262f87a6b801176cd13c375c7d6465f7de8c06ab1051"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/prompts.py",
+      "sha256": "0f318a19c51630d6ead1a6f32ba44aa42f0115d27795c1332cc9621c1ef73d36"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/sam3_utils.py",
+      "sha256": "5229649646317ff8a5d491fa3f9e0ab261e671ca05d4f41fbb19fc1c0ab599af"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/segmentor.py",
+      "sha256": "7e0fe2da0f3dc6d15b9826b3576cb1c43117bce4534b23355fed9899d100e5c4"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/activesam/signatures.py",
+      "sha256": "02506635ef4815182e4af9d702389db450256d0c6e598bb79654a9ec414aa81a"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/calibrate.py",
+      "sha256": "3891e19f6e0e7515c6ed79a63cf98df9007d686ec50a18dae63312fdeb29019a"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/base_config.py",
+      "sha256": "f2adf136cf51ca0819535cdf9d999612b67b7ad9a4cf0857b44bcb31dfea4dec"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cfg_ade20k.py",
+      "sha256": "c94bd9eac573b482df3e1660228b400e7e2e916abe64fe50a243d8dfc7d11c62"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cfg_city_scapes.py",
+      "sha256": "ab836e4d33ecaf178c06387711b78491d66d55b0da20f39e4602ce29cc7eb219"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cfg_coco_object.py",
+      "sha256": "3db782fce39220f493bf3d3370a65f8060e90040191993c2ba83cfca924b6626"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cfg_coco_stuff164k.py",
+      "sha256": "d3a2881801d8a3d499870b9898a018f9647c8260fc10da7b8a2afe1c88b874fb"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cfg_context59.py",
+      "sha256": "299ec33f18a38f405525ee3b69f2761a6ac7d3425ace7d890964edc1c0ea6d1b"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cfg_context60.py",
+      "sha256": "f3676006c80a6314ebb5629f7a52d7f06d5b3df940272e2ebfa9ef004a02ce05"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cfg_voc20.py",
+      "sha256": "fbabba12265cf984af024a54647b8b032ed98373e7367d387b919dde90d90566"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cfg_voc21.py",
+      "sha256": "312c2b31e16ad38f4bc8dccecddce424027f792bf1d7e8b82ea7cdedf0bcbf2b"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cls_ade20k.txt",
+      "sha256": "e53ded02c488bdb903ef000a2d207e4ac4f2bb4502a72572e4aab7c2504aef3a"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cls_city_scapes.txt",
+      "sha256": "099023d64b1648e2c75f1d4828e2c9747f30490a2286fb53e300b738567acc2b"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cls_coco_object.txt",
+      "sha256": "1f17b53017e442257cad2025ab981ddeb28d048af00dcac8ae810bc25a6a9a77"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cls_coco_stuff.txt",
+      "sha256": "fb98709b9ab1baff4fd930bac4a77772a0458c7d534911de545f9a4081e14a3e"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cls_context59.txt",
+      "sha256": "cd808465f06a16169edc25580073f0eda347e64f06cc1c2e24acd0b237f6497d"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cls_context60.txt",
+      "sha256": "5e620446a8699f292a4c2e37fa8918a33dd4f14713dc1b3f22884d2be68b45a1"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cls_voc20.txt",
+      "sha256": "653c79887c452eeb09ee6bd2c87b5f1267ada2fd3b43eeac88e2f0a9b65bc41f"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/configs/cls_voc21.txt",
+      "sha256": "265d9ede93be451d724981c5ffde13a8eb3082674e98021aa8d5445f81f4498a"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/eval.py",
+      "sha256": "053a65b1833680064780803442d39a92914f56a7bf89246c9a9a461a33500c8f"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/figure/activesam.png",
+      "sha256": "bf29ca02824294bad96fff2f9a18a581b064622395210be72041d468e690f848"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/figure/processing_time_vs_miou.png",
+      "sha256": "c9d8e892504d8d5cba5963fd647b53ef361b3a5a00197b568390c4cde0b509ab"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/requirements.txt",
+      "sha256": "f42714ac442c2a3613e8935b360b5d0114c5b3a6c40a86eeac8d318bd6a2efde"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/results/Robustness.png",
+      "sha256": "9e6a794c13991235f0602cc349cb19d4165990a290f8e7f52d7aa1b7c4367ef3"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/results/mIoU_vs_FPS.png",
+      "sha256": "db44e97cbbf19796fb578801c0165b826f82b85aa10d5cbdfe674f3b84212c3a"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/results/main_results.png",
+      "sha256": "ddf409758e2e92221bd41d702240d749b1cd58a03580fdfc81642c18c5af90a5"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/run_corruption.sh",
+      "sha256": "cb1aa7ded95ab1506bf080c0aa58f71a48e93cba9c1755c128f2527134450bff"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/run_eval.sh",
+      "sha256": "8fcf740bb419290d55d33c75ed3a163a34f12f8f05741ce5893d3824291db07b"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/LICENSE",
+      "sha256": "4dea99bfaa016e21bc860d73f344236bd1e5c4977d1a9a8fd32f822b500ae1be"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/__init__.py",
+      "sha256": "7e0230eec57e2f971e43b01f97d73ce41ad6b7f5ec5e84789c5f1084b18abf57"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/assets/bpe_simple_vocab_16e6.txt.gz",
+      "sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/logger.py",
+      "sha256": "04bb9eb7eeb5079d55a685984a062f0715d76a3d8948f9f1c05a8230b704ded2"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/__init__.py",
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/act_ckpt_utils.py",
+      "sha256": "3ea2eef843dd933560475d6caadb6b658297e17aee1e846294646b250d552b70"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/box_ops.py",
+      "sha256": "b8eeb15be8835d1caf6bf97cb7b86c78a1678237741f00f72c54caaf6937ce9e"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/data_misc.py",
+      "sha256": "b245774977bbb1ad408023892e235c2130dd1d61806437874aeadf4701ce6670"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/decoder.py",
+      "sha256": "c1a98f1d84c95e1935745c2584e034c5a7ab576e907fc596b79f84d1bb84b458"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/edt.py",
+      "sha256": "e59289d361ee9ade6f9bcbd42dfd834a939b86ee25ee150a799e2857e4bcb986"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/encoder.py",
+      "sha256": "9f8f413c470dcd6c8d5f8e79987e8146c40b169464a07648289794968c109ff1"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/geometry_encoders.py",
+      "sha256": "a1f52402c4f20fcd833b5b9ba375f266354c71cd4dcdeb92ff18b68737272bfc"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/io_utils.py",
+      "sha256": "a883f422297c442ec8a1faa425dba691bc3c6e81ac2e07638a73be8fe70c4d55"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/maskformer_segmentation.py",
+      "sha256": "bf19bc5a6ffbc9a706a2c7c0eeafafcdd170aa6b44869f3f1326641e25cd10c0"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/memory.py",
+      "sha256": "613864e7e917536e39e7a36ea6439139ad71c9fde8476dd27854ed5e722df02c"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/model_misc.py",
+      "sha256": "2823cbb2448fc450e7b8c11c121343d106edceff2dec9945c6ed39b2ed7f54ae"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/necks.py",
+      "sha256": "d3a96752fbca76588550c3a7b858e1d8b05184c4033e353d97988098e1dbf5b1"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/position_encoding.py",
+      "sha256": "3523232c59e970f8f8b75b226038ff58a8be8454f2eb66f70789ea4361d5c975"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/sam1_task_predictor.py",
+      "sha256": "e62aa62ea32cbe07ea9c1914dd6fe920f8c8ab3de7b4f91207c96760f8a12f1d"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/sam3_image.py",
+      "sha256": "7f091c74190d06457f0fe2c061c96777fce4c4399e1b9cef1b7a99a5de9476c5"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/sam3_image_processor.py",
+      "sha256": "271f25b2d72d4b37579e354a75a52ec96393bb87fe32e1272db3cc2f1e5cee03"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/sam3_tracker_base.py",
+      "sha256": "f414ee17f9efe362760fed89ab3d3eea1c698bcb034b5effdb6ff778ce9ab8dd"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/sam3_tracker_utils.py",
+      "sha256": "b5d15f44eb945d5c130fcde5fac634cc26e2bfa0ca28bcfcf8dc9a8312fed57d"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/sam3_tracking_predictor.py",
+      "sha256": "667c7fa187a0be220771bc687cb6a5bb8ca9fc351d6c1f2532462f16262dc060"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/sam3_video_base.py",
+      "sha256": "c69f00eaa09cb3c5c69893cc0277d68ebaa23fba7cd29c228a27456f1a422db9"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/sam3_video_inference.py",
+      "sha256": "bfa870c8141e7fde2553108a8b1bc2c5d41bc9b750c35fe92881b019ee0e4f65"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/sam3_video_predictor.py",
+      "sha256": "a229bb66a1b3ee4a8db9b51b5a2b9b998cb7b87546cd3cf7612f31e42ce578db"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/text_encoder_ve.py",
+      "sha256": "8b72a73ca67e877fe7cd870c608f7863c51f2015b28c98518cc502233e05966a"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/tokenizer_ve.py",
+      "sha256": "ca5aa97c29b4d12baf0f57533b1afd65315301b107a3deb13af122d2a4ef4cf7"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/utils/__init__.py",
+      "sha256": "2f8defde9c530d8eb9f99cd91b7739a16033148e48f225a8bb7b5a9a059e27ce"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/utils/misc.py",
+      "sha256": "5ce90b3757c048434a3f97b5911a589f9b270d33a4bbaf543cf29cc84727d10d"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/utils/sam1_utils.py",
+      "sha256": "32901c4186c308dab778d621125631acd524ce56f09cfbc15d6894260b7fc40d"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/utils/sam2_utils.py",
+      "sha256": "1ac885372bc4f2ed74de2c53db0d5fcbc050796869ff2e7e3341320b1d960d11"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/vitdet.py",
+      "sha256": "3acb47c3b2bccc03a1227189a40e8ee289f563899ea457ab2f3cd5c78beb684c"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model/vl_combiner.py",
+      "sha256": "fa2e91e3438679e16bdbc9b075814a7e671069b332bd7261554278bc312b10a6"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/model_builder.py",
+      "sha256": "a656c076b6fcef0515e73ca5bc31bec1a69d200392acea47dd3a184dcae826a1"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/perflib/__init__.py",
+      "sha256": "7cae71169245da70023b817c405d689cc497e7c699851b2ed52fd00d2998c6d6"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/perflib/associate_det_trk.py",
+      "sha256": "27bff477a4f5aa6ad1d0976b0273742fe2036fdf764eac753b11c5474672154c"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/perflib/compile.py",
+      "sha256": "ab976a82638e67056c27a9777155f9f281921d677a2bd6a581f68c905d97d8ad"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/perflib/connected_components.py",
+      "sha256": "ce815603808c9bce30a059f33c5002303a76fbda6d371e00a87bf25a9c91a08a"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/perflib/fa3.py",
+      "sha256": "eea8ada3bf3f648f8688e9875be13fa656f6a330fb659bcd6dec48a389e33d3e"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/perflib/masks_ops.py",
+      "sha256": "59a5fb72f9f72d0fa8d1d914ceb6ba8d40508f6d2cc55e56fbae58a05fe95338"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/perflib/nms.py",
+      "sha256": "0ba03b6c91bc66af4a8ac5d8faaebfcbae49a1e6d2e6767b392ac06cc91d1978"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/perflib/triton/connected_components.py",
+      "sha256": "63d3a990c4af3ee9647f5883f5c79b59cb2ab16805747f3ca5850e5281fdb018"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/perflib/triton/nms.py",
+      "sha256": "b09ef33cb5c683b661caa3470b39675cbb87a76022c460ed67047cddc0dce7d3"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/sam/__init__.py",
+      "sha256": "7981afdea898f8ee6234140e22f6ad97c0c112afa7469d1573ecc0d5949d2d2d"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/sam/common.py",
+      "sha256": "0125ea461f17391c11bf27768eef955ce9395c90ff9f6f9420e7c1bf35f474c0"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/sam/mask_decoder.py",
+      "sha256": "c013fd88d0eb13163ccf5a25c8e52ea2304fdbce98fe7a0d468a990fa852dd76"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/sam/prompt_encoder.py",
+      "sha256": "fe86875fced4729bf90ac1a26e8f3a7c718d183537a61b73966bd7bb35b8fe41"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/sam/rope.py",
+      "sha256": "c0e5675f65779ce21ffd7bc8f59e87d0ececf4cd742b10b7ec481c0abb558a11"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/sam/transformer.py",
+      "sha256": "831ed953630dea6e2239fb45ea13b3c6ba3f81ed724ce6ae3da6714216b842be"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/train/__init__.py",
+      "sha256": "1fa111b4a36c70d6045443ad170ece96b33f148c21e366ae5e3f5502f9717371"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/sam3/train/masks_ops.py",
+      "sha256": "e03cc39e9f9d76384def85817389486e6e7f71e330390de5b544a7eed8d409f9"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/signatures/ade20k.npz",
+      "sha256": "035a2c6034fb6d0438cce300fb87decfa43e05512611eb89ac5bec305721deb4"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/signatures/city_scapes.npz",
+      "sha256": "473998f39f1d03efb820b6cd5924ce1a258ea33683c35ae81621cbdeacb439de"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/signatures/coco_object.npz",
+      "sha256": "3ea821fd35e689bdbcdc20ca5b17ac130ccb9598204db734d98ea3b69c8b0b33"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/signatures/coco_stuff164k.npz",
+      "sha256": "ca528d9d00b4b751db698abc8568a8a7d631874c6170025f74bae4b3fff562e4"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/signatures/context59.npz",
+      "sha256": "e5e2d46686f9df54b6dc8fee391c4d46ccbf94b11b3f1bbff05705244abb140e"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/signatures/context60.npz",
+      "sha256": "7f6b79410b8399e9070290d057e89a223b5661e8c316e88fb86247a29def0cbd"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/signatures/voc20.npz",
+      "sha256": "adaec898745a0c74cf3b29dfb9acd577ddaf163af1dec028be520db7d720f931"
+    },
+    {
+      "path": "portable_project/server_experiments/activesam_v2_abcd/vendor/activesam_v2/signatures/voc21.npz",
+      "sha256": "ff2cfdb687572d307c465289a368013c22360831aae2e631d1824647772eea27"
+    }
+  ]
+}

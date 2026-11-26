@@ -1,0 +1,28 @@
+{
+  "score_level": "pre-ECD per-class continuous score map in [0,1]",
+  "B_anchor": {
+    "source": "official ActiveSAM-v2 CPE canonical/alias branches collapsed by official max_over_aliases",
+    "presence_weighted": true,
+    "epg": "official preview admission plus official full-resolution prompt screening",
+    "ecd_prior": "official anchor/CPE class presence"
+  },
+  "C_auxiliary": {
+    "selection": "frozen Stage10 ConceptBank candidate texts + text-only hard-SDG deterministic Top2",
+    "image_encoder": "shared with B",
+    "prompt_context": "official v2 CPE tokens of the corresponding canonical class",
+    "presence_weighted": true,
+    "preview_or_epg_participation": false,
+    "full_resolution_epg_veto": "auxiliary decoding is forbidden when no anchor alias survives the official second EPG screen",
+    "ecd_prior": "unchanged B anchor/CPE presence",
+    "fusion": "0.5A+0.25Q1+0.25Q2; 0.75A+0.25Q1; A"
+  },
+  "D_fasc": {
+    "input": "C AWM score tensor plus already-computed SAM3 vision_features",
+    "operation": "frozen Stage37 FASC-v1 G_c at eligible one-pixel boundaries",
+    "extra_sam3_forward": 0,
+    "post_ecd_rewrite": false
+  },
+  "active_set": "B/C/D exact same official v2 CPE+EPG active class IDs",
+  "MABC": "absent from all v2 A/B/C/D rows",
+  "ECD": "vendored official ActiveSAM-v2 ExclusiveConceptDecoder without modification"
+}

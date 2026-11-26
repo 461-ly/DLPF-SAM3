@@ -1,0 +1,1980 @@
+{
+  "protocol": "stage10_frozen_text_only_hard_sdg_top2",
+  "dataset": "coco_stuff164k",
+  "max_concepts_per_class": 5,
+  "max_auxiliaries": 2,
+  "use_sdg": true,
+  "delta": 0.0,
+  "concept_candidate_sha256": "f4ea41be890a697f0006879716eeca5872378d993fa4920df2dc8541e9dde426",
+  "frozen_text_cache_sha256": "92ca0d7e7a674211d12900060e0302ddcbc51740f309d8a239f9ef790450b4f0",
+  "classes": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "selected_prompts": [
+        "standing person"
+      ],
+      "selected_concept_ids": [
+        4
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "bicycle",
+      "selected_prompts": [
+        "pedal bicycle",
+        "pedal bike"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "selected_prompts": [
+        "motor car",
+        "passenger car"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "motorcycle",
+      "selected_prompts": [
+        "street motorcycle",
+        "sport motorcycle"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 4,
+      "class_name": "airplane",
+      "selected_prompts": [
+        "aircraft",
+        "passenger plane"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "bus",
+      "selected_prompts": [
+        "city bus",
+        "transit bus"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 6,
+      "class_name": "train",
+      "selected_prompts": [
+        "rail train",
+        "freight train"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "truck",
+      "selected_prompts": [
+        "delivery truck",
+        "pickup truck"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 8,
+      "class_name": "boat",
+      "selected_prompts": [
+        "small boat",
+        "fishing boat"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 9,
+      "class_name": "trafficlight",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 10,
+      "class_name": "firehydrant",
+      "selected_prompts": [
+        "fire hydrant",
+        "hydrant"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 11,
+      "class_name": "stopsign",
+      "selected_prompts": [
+        "stop sign",
+        "stop sign board"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 12,
+      "class_name": "parkingmeter",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 13,
+      "class_name": "bench",
+      "selected_prompts": [
+        "park bench",
+        "bench seat"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 14,
+      "class_name": "bird",
+      "selected_prompts": [
+        "small bird",
+        "bird animal"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 15,
+      "class_name": "cat",
+      "selected_prompts": [
+        "house cat",
+        "pet cat"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 16,
+      "class_name": "dog",
+      "selected_prompts": [
+        "pet dog",
+        "dog animal"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 17,
+      "class_name": "horse",
+      "selected_prompts": [
+        "horse animal",
+        "riding horse"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 18,
+      "class_name": "sheep",
+      "selected_prompts": [
+        "sheep animal",
+        "wool sheep"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 19,
+      "class_name": "cow",
+      "selected_prompts": [
+        "cow animal",
+        "dairy cow"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 20,
+      "class_name": "elephant",
+      "selected_prompts": [
+        "elephant animal",
+        "asian elephant"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 21,
+      "class_name": "bear",
+      "selected_prompts": [
+        "black bear",
+        "brown bear"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 22,
+      "class_name": "zebra",
+      "selected_prompts": [
+        "zebra herd",
+        "zebra animal"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 23,
+      "class_name": "giraffe",
+      "selected_prompts": [
+        "tall giraffe",
+        "giraffe animal"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 24,
+      "class_name": "backpack",
+      "selected_prompts": [
+        "school backpack",
+        "back pack"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 25,
+      "class_name": "umbrella",
+      "selected_prompts": [
+        "sun umbrella",
+        "rain umbrella"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 26,
+      "class_name": "handbag",
+      "selected_prompts": [
+        "lady handbag",
+        "purse"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 27,
+      "class_name": "tie",
+      "selected_prompts": [
+        "neck tie",
+        "bow tie"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 28,
+      "class_name": "suitcase",
+      "selected_prompts": [
+        "travel suitcase",
+        "carry on suitcase"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 29,
+      "class_name": "frisbee",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 30,
+      "class_name": "skis",
+      "selected_prompts": [
+        "pair of skis",
+        "ski boards"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 31,
+      "class_name": "snowboard",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 32,
+      "class_name": "sportsball",
+      "selected_prompts": [
+        "ball",
+        "sports ball"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 33,
+      "class_name": "kite",
+      "selected_prompts": [
+        "paper kite",
+        "kite toy"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 34,
+      "class_name": "baseballbat",
+      "selected_prompts": [
+        "bat",
+        "baseball bat"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 35,
+      "class_name": "baseballglove",
+      "selected_prompts": [
+        "baseball glove",
+        "catcher glove"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 36,
+      "class_name": "skateboard",
+      "selected_prompts": [
+        "street skateboard"
+      ],
+      "selected_concept_ids": [
+        3
+      ]
+    },
+    {
+      "class_id": 37,
+      "class_name": "surfboard",
+      "selected_prompts": [
+        "surf board",
+        "surfing board"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 38,
+      "class_name": "tennisracket",
+      "selected_prompts": [
+        "racket",
+        "tennis racket"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 39,
+      "class_name": "bottle",
+      "selected_prompts": [
+        "glass bottle",
+        "water bottle"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 40,
+      "class_name": "wineglass",
+      "selected_prompts": [
+        "wine glass",
+        "stemmed glass"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 41,
+      "class_name": "cup",
+      "selected_prompts": [
+        "tea cup",
+        "coffee cup"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 42,
+      "class_name": "fork",
+      "selected_prompts": [
+        "table fork",
+        "metal fork"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 43,
+      "class_name": "knife",
+      "selected_prompts": [
+        "table knife",
+        "kitchen knife"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 44,
+      "class_name": "spoon",
+      "selected_prompts": [
+        "metal spoon",
+        "eating spoon"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 45,
+      "class_name": "bowl",
+      "selected_prompts": [
+        "dish bowl",
+        "serving bowl"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 46,
+      "class_name": "banana",
+      "selected_prompts": [
+        "yellow banana",
+        "banana fruit"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 47,
+      "class_name": "apple",
+      "selected_prompts": [
+        "red apple",
+        "green apple"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 48,
+      "class_name": "sandwich",
+      "selected_prompts": [
+        "sandwich bread",
+        "filled sandwich"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 49,
+      "class_name": "orange",
+      "selected_prompts": [
+        "orange fruit",
+        "ripe orange"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 50,
+      "class_name": "broccoli",
+      "selected_prompts": [
+        "broccoli head",
+        "green broccoli"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 51,
+      "class_name": "carrot",
+      "selected_prompts": [
+        "carrot root",
+        "orange carrot"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 52,
+      "class_name": "hotdog",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 53,
+      "class_name": "pizza",
+      "selected_prompts": [
+        "pizza pie",
+        "cheese pizza"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 54,
+      "class_name": "donut",
+      "selected_prompts": [
+        "ring donut",
+        "glazed donut"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 55,
+      "class_name": "cake",
+      "selected_prompts": [
+        "layer cake",
+        "birthday cake"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 56,
+      "class_name": "chair",
+      "selected_prompts": [
+        "side chair",
+        "wooden chair"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 57,
+      "class_name": "couch",
+      "selected_prompts": [
+        "fabric couch",
+        "living room couch"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 58,
+      "class_name": "pottedplant",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 59,
+      "class_name": "bed",
+      "selected_prompts": [
+        "bed frame",
+        "single bed"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 60,
+      "class_name": "diningtable",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 61,
+      "class_name": "toilet",
+      "selected_prompts": [
+        "toilet bowl",
+        "flush toilet"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 62,
+      "class_name": "tv",
+      "selected_prompts": [
+        "tv monitor",
+        "television"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 63,
+      "class_name": "laptop",
+      "selected_prompts": [
+        "laptop pc",
+        "notebook computer"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 64,
+      "class_name": "mouse",
+      "selected_prompts": [
+        "pc mouse",
+        "wireless mouse"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 65,
+      "class_name": "remote",
+      "selected_prompts": [
+        "tv remote",
+        "remote control"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 66,
+      "class_name": "keyboard",
+      "selected_prompts": [
+        "pc keyboard",
+        "typing keyboard"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 67,
+      "class_name": "cellphone",
+      "selected_prompts": [
+        "cell phone",
+        "mobile phone"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 68,
+      "class_name": "microwave",
+      "selected_prompts": [
+        "microwave unit",
+        "microwave oven"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 69,
+      "class_name": "oven",
+      "selected_prompts": [
+        "kitchen oven",
+        "stove oven"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 70,
+      "class_name": "toaster",
+      "selected_prompts": [
+        "bread toaster",
+        "toaster appliance"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 71,
+      "class_name": "sink",
+      "selected_prompts": [
+        "kitchen sink",
+        "bathroom sink"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 72,
+      "class_name": "refrigerator",
+      "selected_prompts": [
+        "refrigerator unit",
+        "fridge"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 73,
+      "class_name": "book",
+      "selected_prompts": [
+        "book volume",
+        "paperback book"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 74,
+      "class_name": "clock",
+      "selected_prompts": [
+        "wall clock",
+        "digital clock"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 75,
+      "class_name": "vase",
+      "selected_prompts": [
+        "glass vase",
+        "flower vase"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 76,
+      "class_name": "scissors",
+      "selected_prompts": [
+        "metal scissors",
+        "cutting scissors"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 77,
+      "class_name": "teddybear",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 78,
+      "class_name": "hairdrier",
+      "selected_prompts": [
+        "hair drier",
+        "hair dryer"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 79,
+      "class_name": "toothbrush",
+      "selected_prompts": [
+        "bathroom toothbrush",
+        "dental toothbrush"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 80,
+      "class_name": "banner",
+      "selected_prompts": [
+        "banner sign",
+        "fabric banner"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 81,
+      "class_name": "blanket",
+      "selected_prompts": [
+        "cover blanket",
+        "bed blanket"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 82,
+      "class_name": "branch",
+      "selected_prompts": [
+        "branch limb"
+      ],
+      "selected_concept_ids": [
+        4
+      ]
+    },
+    {
+      "class_id": 83,
+      "class_name": "bridge",
+      "selected_prompts": [
+        "bridge structure",
+        "overpass bridge"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 84,
+      "class_name": "building-other",
+      "selected_prompts": [
+        "other building",
+        "building structure"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 85,
+      "class_name": "bush",
+      "selected_prompts": [
+        "bush plant",
+        "shrub"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 86,
+      "class_name": "cabinet",
+      "selected_prompts": [
+        "cabinet unit",
+        "kitchen cabinet"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 87,
+      "class_name": "cage",
+      "selected_prompts": [
+        "pet cage",
+        "wire cage"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 88,
+      "class_name": "cardboard",
+      "selected_prompts": [
+        "cardboard paper",
+        "cardboard sheet"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 89,
+      "class_name": "carpet",
+      "selected_prompts": [
+        "carpet flooring"
+      ],
+      "selected_concept_ids": [
+        3
+      ]
+    },
+    {
+      "class_id": 90,
+      "class_name": "ceiling-other",
+      "selected_prompts": [
+        "other ceiling",
+        "misc ceiling"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 91,
+      "class_name": "ceiling-tile",
+      "selected_prompts": [
+        "ceiling tile",
+        "tiled ceiling"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 92,
+      "class_name": "cloth",
+      "selected_prompts": [
+        "fabric"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 93,
+      "class_name": "clothes",
+      "selected_prompts": [
+        "clothing"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 94,
+      "class_name": "clouds",
+      "selected_prompts": [
+        "white clouds"
+      ],
+      "selected_concept_ids": [
+        2
+      ]
+    },
+    {
+      "class_id": 95,
+      "class_name": "counter",
+      "selected_prompts": [
+        "shop counter",
+        "service counter"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 96,
+      "class_name": "cupboard",
+      "selected_prompts": [
+        "cupboard doors",
+        "cupboard cabinet"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 97,
+      "class_name": "curtain",
+      "selected_prompts": [
+        "window curtain",
+        "curtain fabric"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 98,
+      "class_name": "desk-stuff",
+      "selected_prompts": [
+        "desk",
+        "work desk"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 99,
+      "class_name": "dirt",
+      "selected_prompts": [
+        "dirt ground",
+        "earth dirt"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 100,
+      "class_name": "door-stuff",
+      "selected_prompts": [
+        "door frame",
+        "door surface"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 101,
+      "class_name": "fence",
+      "selected_prompts": [
+        "wood fence",
+        "wire fence"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 102,
+      "class_name": "floor-marble",
+      "selected_prompts": [
+        "marble floor",
+        "marble tile floor"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 103,
+      "class_name": "floor-other",
+      "selected_prompts": [
+        "other floor"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 104,
+      "class_name": "floor-stone",
+      "selected_prompts": [
+        "stone floor",
+        "slate floor"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 105,
+      "class_name": "floor-tile",
+      "selected_prompts": [
+        "tile floor",
+        "floor tiles"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 106,
+      "class_name": "floor-wood",
+      "selected_prompts": [
+        "wood floor",
+        "wooden floor"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 107,
+      "class_name": "flower",
+      "selected_prompts": [
+        "flower plant",
+        "floral flower"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 108,
+      "class_name": "fog",
+      "selected_prompts": [
+        "misty fog",
+        "mist"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 109,
+      "class_name": "food-other",
+      "selected_prompts": [
+        "other food",
+        "assorted food"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 110,
+      "class_name": "fruit",
+      "selected_prompts": [
+        "fruit pieces",
+        "fruit food"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 111,
+      "class_name": "furniture-other",
+      "selected_prompts": [
+        "other furniture",
+        "assorted furniture"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 112,
+      "class_name": "grass",
+      "selected_prompts": [
+        "green grass",
+        "lawn grass"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 113,
+      "class_name": "gravel",
+      "selected_prompts": [
+        "gravel stones",
+        "gravel ground"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 114,
+      "class_name": "ground-other",
+      "selected_prompts": [
+        "other ground",
+        "ground surface"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 115,
+      "class_name": "hill",
+      "selected_prompts": [
+        "small hill",
+        "hill slope"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 116,
+      "class_name": "house",
+      "selected_prompts": [
+        "house building",
+        "dwelling house"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 117,
+      "class_name": "leaves",
+      "selected_prompts": [
+        "leaf",
+        "foliage"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 118,
+      "class_name": "light",
+      "selected_prompts": [
+        "ceiling light",
+        "light fixture"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 119,
+      "class_name": "mat",
+      "selected_prompts": [
+        "floor mat",
+        "doormat"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 120,
+      "class_name": "metal",
+      "selected_prompts": [
+        "metal sheet",
+        "metal material"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 121,
+      "class_name": "mirror-stuff",
+      "selected_prompts": [
+        "mirror",
+        "mirror surface"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 122,
+      "class_name": "moss",
+      "selected_prompts": [
+        "green moss",
+        "moss ground"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 123,
+      "class_name": "mountain",
+      "selected_prompts": [
+        "mountain range",
+        "mountain peak"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 124,
+      "class_name": "mud",
+      "selected_prompts": [
+        "mud surface",
+        "mud soil"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 125,
+      "class_name": "napkin",
+      "selected_prompts": [
+        "table napkin",
+        "paper napkin"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 126,
+      "class_name": "net",
+      "selected_prompts": [
+        "wire net",
+        "mesh net"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 127,
+      "class_name": "paper",
+      "selected_prompts": [
+        "paper sheet",
+        "paper pages"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 128,
+      "class_name": "pavement",
+      "selected_prompts": [
+        "street pavement",
+        "asphalt pavement"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 129,
+      "class_name": "pillow",
+      "selected_prompts": [
+        "bed pillow",
+        "cushion pillow"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 130,
+      "class_name": "plant-other",
+      "selected_prompts": [
+        "other plant",
+        "misc plant"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 131,
+      "class_name": "plastic",
+      "selected_prompts": [
+        "plastic sheet",
+        "plastic material"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 132,
+      "class_name": "platform",
+      "selected_prompts": [
+        "platform deck",
+        "stage platform"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 133,
+      "class_name": "playingfield",
+      "selected_prompts": [
+        "playing field",
+        "sports field"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 134,
+      "class_name": "railing",
+      "selected_prompts": [
+        "stair railing"
+      ],
+      "selected_concept_ids": [
+        4
+      ]
+    },
+    {
+      "class_id": 135,
+      "class_name": "railroad",
+      "selected_prompts": [
+        "railway tracks"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 136,
+      "class_name": "river",
+      "selected_prompts": [
+        "river water",
+        "river channel"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 137,
+      "class_name": "road",
+      "selected_prompts": [
+        "paved road",
+        "asphalt road"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 138,
+      "class_name": "rock",
+      "selected_prompts": [
+        "rocks"
+      ],
+      "selected_concept_ids": [
+        3
+      ]
+    },
+    {
+      "class_id": 139,
+      "class_name": "roof",
+      "selected_prompts": [
+        "roof top",
+        "building roof"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 140,
+      "class_name": "rug",
+      "selected_prompts": [
+        "area rug",
+        "floor rug"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 141,
+      "class_name": "salad",
+      "selected_prompts": [
+        "salad bowl",
+        "fresh salad"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 142,
+      "class_name": "sand",
+      "selected_prompts": [
+        "beach sand",
+        "sand surface"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 143,
+      "class_name": "sea",
+      "selected_prompts": [
+        "open sea",
+        "sea surface"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 144,
+      "class_name": "shelf",
+      "selected_prompts": [
+        "wall shelf",
+        "shelf unit"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 145,
+      "class_name": "sky-other",
+      "selected_prompts": [
+        "sky",
+        "sky area"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 146,
+      "class_name": "skyscraper",
+      "selected_prompts": [],
+      "selected_concept_ids": []
+    },
+    {
+      "class_id": 147,
+      "class_name": "snow",
+      "selected_prompts": [
+        "snow cover",
+        "white snow"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 148,
+      "class_name": "solid-other",
+      "selected_prompts": [
+        "other solid",
+        "solid material"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 149,
+      "class_name": "stairs",
+      "selected_prompts": [
+        "staircase",
+        "flight of stairs"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 150,
+      "class_name": "stone",
+      "selected_prompts": [
+        "stone pieces",
+        "stone material"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 151,
+      "class_name": "straw",
+      "selected_prompts": [
+        "straw pieces",
+        "straw material"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 152,
+      "class_name": "structural-other",
+      "selected_prompts": [
+        "structural element"
+      ],
+      "selected_concept_ids": [
+        4
+      ]
+    },
+    {
+      "class_id": 153,
+      "class_name": "table",
+      "selected_prompts": [
+        "work table",
+        "table surface"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 154,
+      "class_name": "tent",
+      "selected_prompts": [
+        "camp tent",
+        "canvas tent"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 155,
+      "class_name": "textile-other",
+      "selected_prompts": [
+        "other textile",
+        "textile material"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 156,
+      "class_name": "towel",
+      "selected_prompts": [
+        "towel cloth",
+        "hand towel"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 157,
+      "class_name": "tree",
+      "selected_prompts": [
+        "trees",
+        "large tree"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 158,
+      "class_name": "vegetable",
+      "selected_prompts": [
+        "green vegetable",
+        "vegetable produce"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 159,
+      "class_name": "wall-brick",
+      "selected_prompts": [
+        "brick wall",
+        "wall of brick"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 160,
+      "class_name": "wall-concrete",
+      "selected_prompts": [
+        "concrete wall",
+        "cement wall"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 161,
+      "class_name": "wall-other",
+      "selected_prompts": [
+        "other wall"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 162,
+      "class_name": "wall-panel",
+      "selected_prompts": [
+        "panel wall",
+        "wall panels"
+      ],
+      "selected_concept_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "class_id": 163,
+      "class_name": "wall-stone",
+      "selected_prompts": [
+        "stone wall"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 164,
+      "class_name": "wall-tile",
+      "selected_prompts": [
+        "tiled wall"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 165,
+      "class_name": "wall-wood",
+      "selected_prompts": [
+        "wood wall",
+        "wooden wall"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 166,
+      "class_name": "water-other",
+      "selected_prompts": [
+        "other water",
+        "water surface"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 167,
+      "class_name": "waterdrops",
+      "selected_prompts": [
+        "water drops",
+        "raindrops"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 168,
+      "class_name": "window-blind",
+      "selected_prompts": [
+        "window blind",
+        "window shade"
+      ],
+      "selected_concept_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "class_id": 169,
+      "class_name": "window-other",
+      "selected_prompts": [
+        "other window",
+        "window opening"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 170,
+      "class_name": "wood",
+      "selected_prompts": [
+        "wood surface",
+        "timber"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    }
+  ]
+}

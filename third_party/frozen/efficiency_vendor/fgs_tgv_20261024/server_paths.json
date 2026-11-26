@@ -1,0 +1,20 @@
+{
+  "python": "/data2/csc/activesam_2026/venvs/activesam_py312/bin/python",
+  "source_package": "/data2/csc/activesam_2026/postprocess_multimodule_full8_20261024",
+  "source_run": "/data2/csc/activesam_2026/postprocess_multimodule_full8_20261024_runs",
+  "contract": "/data2/csc/activesam_2026/crop_selection_ablation_20261018/deps/multiview_original/input_contract.json",
+  "bundle": "/data2/csc/activesam_2026/activesam_v2_abcd",
+  "checkpoint": "/data2/csc/activesam_2026/activesam_server_assets/checkpoints/sam3.pt",
+  "wrapper": "/data2/csc/activesam_2026/qtva_delivery_v4/query_update_capture/runtime/run_turing_fp16.py",
+  "report_root": "/data2/csc/activesam_2026/postprocess_round2_responsecache_20261024_preflight",
+  "output_root": "/data2/csc/activesam_2026/postprocess_round2_responsecache_20261024_replay_runs",
+  "forward_output_root": "/data2/csc/activesam_2026/postprocess_round2_responsecache_20261024_new_forward_runs",
+  "gpu_qualification_report": "/data2/csc/activesam_2026/postprocess_round2_responsecache_20261024_preflight/actual_linux_gpu_qualification.json",
+  "response_cache_policy": {
+    "mode": "auto_disable_before_start",
+    "reserve_bytes": 53687091200,
+    "on_runtime_shortfall": "fail",
+    "stream_chunk_bytes": 4194304
+  },
+  "gpus": ["0", "1"]
+}

@@ -1,0 +1,62 @@
+{
+  "group_id": "fgs_mapped025_tgv_ctv_original_shared",
+  "members": [
+    "matched_fgs_author_mapped025",
+    "fgs_mapped025_then_tgv_raw",
+    "fgs_mapped025_then_ctv_nuclear_raw"
+  ],
+  "module_path": "groups/fgs_tgv_group_20261024.py",
+  "factory": "build",
+  "global_parameters": {
+    "fgs_author_lambda": 900.0,
+    "fgs_opencv_lambda": 342.85714285714283,
+    "fgs_sigma_color_uint8": 25.5,
+    "fgs_iterations": 3,
+    "fgs_lambda_attenuation": 0.25,
+    "fgs_residual_strength": 0.25,
+    "tgv_alpha1": 0.1,
+    "tgv_alpha0": 0.2,
+    "tgv_iterations": 500,
+    "whole_group_cost_limit_seconds": 300.0,
+    "ctv_original_weight": 0.1,
+    "ctv_full_C": true,
+    "ctv_max_iterations": 250,
+    "ctv_tolerance": 0.0001,
+    "ctv_resource_policy": {
+      "gpu_full_score_buffers": 26,
+      "gpu_plane_buffers": 128,
+      "gpu_reserve_bytes": 1073741824,
+      "cpu_full_score_buffers": 30,
+      "cpu_plane_buffers": 128,
+      "cpu_reserve_bytes": 4294967296,
+      "cpu_threads": 4,
+      "cpu_cost_guard_seconds": 3600.0,
+      "gpu_cost_guard_seconds": 300.0,
+      "cpu_lock_wait_seconds": 14400.0
+    }
+  },
+  "source_sha256": {
+    "algorithms/fgs_tgv_20261024/evaluate_fgs_author_mapping.py": "163bc9969fa54cdae07c40740890790a1698fb1e7611fb58276ffe4942dcacc1",
+    "algorithms/fgs_tgv_20261024/fgs_mapped_then_tgv_20261024.py": "921883ead0cb71b952d791436431e59777c4e9476e2c85909f08e80082f54e7f",
+    "algorithms/fgs_tgv_20261024/LICENSE_TGV_UPSTREAM.txt": "79b4e2f56966cd4262c8ef4001b106cb425ede221826ee634db60f97e5eee49e",
+    "algorithms/fgs_tgv_20261024/operators.py": "09ab20f0e3918d42a565656dc9c74d0d2ee25c63d4d4f0d04b20af24cb3e0e39",
+    "algorithms/fgs_tgv_20261024/SOURCE_COPIES.json": "03a1e9d0fec64fe9650f59d6a8569992716544501b93e65d80357923fc608cc7",
+    "algorithms/fgs_tgv_20261024/tgv_nvrtc_20261024.py": "bd11959b3f5c2974ae998cfcb44c4c7712235a2312780b9d955886f1eb37cce0",
+    "algorithms/fgs_tgv_20261024/tgv_nvrtc_compact_20261024.py": "2d8b095e5ee10921e5bb30c57d5e6e53634baacdd3293f9d087d37de17609942",
+    "algorithms/fgs_tgv_20261024/tgv_platform_loader_20261024.py": "f428483af89c5ca04aa5a973a10f5ee9722f7041475397445146f137bfe782df",
+    "algorithms/fgs_tgv_20261024/tgv_second_order.py": "dbec1633cb12cd6f16fcf8a6a246d99bacb2d82159a2c73f47bd68890c0b0961",
+    "groups/fgs_tgv_group_20261024.py": "0df1569d1330625880c6b7bc7e4bd1a3f1bb341e04c539f88bdb8232cdf9b834",
+    "ctv_resources.py": "f78770a0a5fa7fd2e211e6c1aa81ade0d8e0249b57103d383e051e17de934cf6",
+    "algorithms/fgs_tgv_20261024/ctv_jacobian_nuclear_20261024.py": "e7b69a392dc40bd697db16235f380ace0c0b46f834ce1e8317544351d43382cf",
+    "algorithms/fgs_tgv_20261024/fgs_mapped_then_ctv_20261024.py": "c0ae924dbe30a39dc3ba424f432c3cde620fb42e1484ea59d130934539976652",
+    "development/TGV_summary.json": "f22ba91da98a9761a1af2145ecfd0cbe499ab7489eafcd1de64f77b6635e7604",
+    "development/TGV_registration.json": "3ac32edc2fc3cb98bad8fb4ecd9c248570c2df38ffe3cfe307bb2430aa63dc23",
+    "development/CTV_registration.json": "d43b70e78c167c074e0f2557ab34e405e2245b726abb4854865a06f8b61983b2",
+    "development/TGV_confusions.npz": "0b237f3604a27058126165b1b46822b2d3210a1d3d5381a55e8d2d748183fc04",
+    "development/CTV_confusions.npz": "fcfe6475904c1a22905c7c3e0d7be4ebcff5f2904423b371bb3ab23e3372b530",
+    "groups/GROUP_SCOPE_20261025.json": "5bc767dff2dca5aaaa7cccc2c3bd6d9c1c368ff027366a74446d42ad6707d198"
+  },
+  "uses_cuda": true,
+  "development_evidence": "development/CTV_summary.json",
+  "development_evidence_sha256": "825804a3cf1f3d52015dc13fe0fb41a413b1c7cd4a594ea4ac450c42a32a6ea0"
+}

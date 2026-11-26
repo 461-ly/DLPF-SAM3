@@ -1,0 +1,11 @@
+configs/server_paths.yaml
+outputs/*
+!outputs/.gitkeep
+work_dirs/*
+!work_dirs/.gitkeep
+logs/*
+!logs/.gitkeep
+*.zip
+*.tar.gz
+__pycache__/
+*.pyc

@@ -1,0 +1,258 @@
+{
+  "protocol": "stage10_frozen_text_only_hard_sdg_top2",
+  "dataset": "voc21",
+  "max_concepts_per_class": 5,
+  "max_auxiliaries": 2,
+  "use_sdg": true,
+  "delta": 0.0,
+  "concept_candidate_sha256": "c1664febe4070619b607420325dca2efcb8d3fad5bb0cee128f45d0751e03369",
+  "frozen_text_cache_sha256": "0a251b8eb927fc464e8e55eb866562f3a13ab435e3e3337609b3f71e10200990",
+  "classes": [
+    {
+      "class_id": 0,
+      "class_name": "background",
+      "selected_prompts": [
+        "sky"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "aeroplane",
+      "selected_prompts": [
+        "airplane",
+        "plane"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "bicycle",
+      "selected_prompts": [
+        "pedal bicycle",
+        "bike"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "bird",
+      "selected_prompts": [
+        "wild bird",
+        "avian"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 4,
+      "class_name": "ship",
+      "selected_prompts": [
+        "boat",
+        "vessel"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "bottle",
+      "selected_prompts": [
+        "glass bottle",
+        "wine bottle"
+      ],
+      "selected_concept_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "class_id": 6,
+      "class_name": "bus",
+      "selected_prompts": [
+        "city bus",
+        "transit bus"
+      ],
+      "selected_concept_ids": [
+        2,
+        4
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "car",
+      "selected_prompts": [
+        "motorcar",
+        "vehicle"
+      ],
+      "selected_concept_ids": [
+        3,
+        2
+      ]
+    },
+    {
+      "class_id": 8,
+      "class_name": "cat",
+      "selected_prompts": [
+        "tabby cat",
+        "domestic cat"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 9,
+      "class_name": "chair",
+      "selected_prompts": [
+        "rocking chair",
+        "armchair"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 10,
+      "class_name": "cow",
+      "selected_prompts": [
+        "dairy cow",
+        "heifer"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 11,
+      "class_name": "table",
+      "selected_prompts": [
+        "kitchen table",
+        "dining table"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    },
+    {
+      "class_id": 12,
+      "class_name": "dog",
+      "selected_prompts": [
+        "puppy",
+        "canine"
+      ],
+      "selected_concept_ids": [
+        3,
+        1
+      ]
+    },
+    {
+      "class_id": 13,
+      "class_name": "horse",
+      "selected_prompts": [
+        "racehorse",
+        "equine"
+      ],
+      "selected_concept_ids": [
+        4,
+        1
+      ]
+    },
+    {
+      "class_id": 14,
+      "class_name": "motorbike",
+      "selected_prompts": [
+        "motorcycle"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 15,
+      "class_name": "person",
+      "selected_prompts": [
+        "people",
+        "man"
+      ],
+      "selected_concept_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "class_id": 16,
+      "class_name": "pottedplant",
+      "selected_prompts": [
+        "potted plant",
+        "pot plant"
+      ],
+      "selected_concept_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "class_id": 17,
+      "class_name": "sheep",
+      "selected_prompts": [
+        "woolly sheep",
+        "ewe"
+      ],
+      "selected_concept_ids": [
+        4,
+        3
+      ]
+    },
+    {
+      "class_id": 18,
+      "class_name": "sofa",
+      "selected_prompts": [
+        "couch"
+      ],
+      "selected_concept_ids": [
+        1
+      ]
+    },
+    {
+      "class_id": 19,
+      "class_name": "train",
+      "selected_prompts": [
+        "freight train",
+        "subway train"
+      ],
+      "selected_concept_ids": [
+        4,
+        2
+      ]
+    },
+    {
+      "class_id": 20,
+      "class_name": "tvmonitor",
+      "selected_prompts": [
+        "tv monitor",
+        "television monitor"
+      ],
+      "selected_concept_ids": [
+        2,
+        1
+      ]
+    }
+  ]
+}

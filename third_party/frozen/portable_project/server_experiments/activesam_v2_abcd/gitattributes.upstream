@@ -1,0 +1,11 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# Preserve the canonical bytes from the official upstream Git blobs.
+vendor/activesam_v2/** -text
+vendor/activesam_v2/signatures/** binary

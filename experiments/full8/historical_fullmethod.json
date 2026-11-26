@@ -1,0 +1,17 @@
+{
+  "source": "User-pasted completed K=2/3/4 Full8 macro.csv and per_dataset.csv, received 2026-11-18; original server files not locally available.",
+  "macro8": 65.78965289740069,
+  "images": 25608,
+  "method": "original CPE + safe K3 AWM + frozen GVRR",
+  "same_run_pair": false,
+  "per_dataset": {
+    "voc21": 84.24387812791588,
+    "context60": 57.01040742147182,
+    "coco_object": 68.45249666915788,
+    "voc20": 96.65922186759481,
+    "context59": 61.923639206797354,
+    "coco_stuff164k": 44.50171357845231,
+    "city_scapes": 72.71187201783141,
+    "ade20k": 40.81399428998403
+  }
+}

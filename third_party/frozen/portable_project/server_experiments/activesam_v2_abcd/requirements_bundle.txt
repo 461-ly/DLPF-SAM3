@@ -1,0 +1,3 @@
+-r vendor/activesam_v2/requirements.txt
+PyYAML
+pytest

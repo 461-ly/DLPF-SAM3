@@ -1,0 +1,24 @@
+{
+  "repo_url": "https://github.com/VILA-Lab/ActiveSAM.git",
+  "commit": "f6625510e8ed06cbe9750f42c57b11741b65bc7d",
+  "snapshot_note": "git clone --depth 1; .git metadata excluded from portable bundle",
+  "critical_source_sha256": {
+    "README.md": "e35126838dd77198f93bdae44ae2a8bf36b856c2d9e5e1a4a5e4711a0a4da9a5",
+    "calibrate.py": "3891e19f6e0e7515c6ed79a63cf98df9007d686ec50a18dae63312fdeb29019a",
+    "activesam/segmentor.py": "7e0fe2da0f3dc6d15b9826b3576cb1c43117bce4534b23355fed9899d100e5c4",
+    "activesam/ecd.py": "ad7ed51d62f1d1cf1326d27f2d2e56cc66b7ea87bb30b61537deba000996e2e0",
+    "activesam/signatures.py": "02506635ef4815182e4af9d702389db450256d0c6e598bb79654a9ec414aa81a",
+    "activesam/prompts.py": "0f318a19c51630d6ead1a6f32ba44aa42f0115d27795c1332cc9621c1ef73d36",
+    "activesam/sam3_utils.py": "5229649646317ff8a5d491fa3f9e0ab261e671ca05d4f41fbb19fc1c0ab599af"
+  },
+  "official_signature_sha256": {
+    "voc21": "ff2cfdb687572d307c465289a368013c22360831aae2e631d1824647772eea27",
+    "context60": "7f6b79410b8399e9070290d057e89a223b5661e8c316e88fb86247a29def0cbd",
+    "coco_object": "3ea821fd35e689bdbcdc20ca5b17ac130ccb9598204db734d98ea3b69c8b0b33",
+    "voc20": "adaec898745a0c74cf3b29dfb9acd577ddaf163af1dec028be520db7d720f931",
+    "context59": "e5e2d46686f9df54b6dc8fee391c4d46ccbf94b11b3f1bbff05705244abb140e",
+    "coco_stuff164k": "ca528d9d00b4b751db698abc8568a8a7d631874c6170025f74bae4b3fff562e4",
+    "city_scapes": "473998f39f1d03efb820b6cd5924ce1a258ea33683c35ae81621cbdeacb439de",
+    "ade20k": "035a2c6034fb6d0438cce300fb87decfa43e05512611eb89ac5bec305721deb4"
+  }
+}
